@@ -1,7 +1,7 @@
 {
  "app": "UltraUlta",
  "sample": false,
- "generated_at": "2027-01-01T07:21:08+00:00",
+ "generated_at": "2027-01-01T20:10:25+00:00",
  "sources": {
   "reddit_muaonthecheap": {
    "ok": false,
@@ -17,33 +17,50 @@
   },
   "slickdeals": {
    "ok": true,
-   "count": 53,
-   "fetched_at": "2027-01-01T07:21:02+00:00"
+   "count": 54,
+   "fetched_at": "2027-01-01T20:10:19+00:00"
   },
   "hip2save": {
    "ok": true,
    "count": 216,
-   "fetched_at": "2027-01-01T07:21:08+00:00"
+   "fetched_at": "2027-01-01T20:10:25+00:00"
   }
  },
  "items": [
   {
-   "id": "Hip2Save:365643599",
+   "id": "Hip2Save:3109621505",
    "source": "Hip2Save",
-   "title": "Today Only at ULTA: $36 Benefit Primer for Just $16.20 + More Half-Price Beauty Deals",
+   "title": "Today Only at ULTA: Score 50% Off TULA & More Popular Skincare Products",
    "url": "https://hip2save.com/deals/ulta-love-your-skin-event/",
-   "created": 1798760400,
+   "created": 1798809540,
+   "score": 0,
+   "brands": [],
+   "types": [
+    "percent_off"
+   ],
+   "type_labels": [
+    "% off"
+   ],
+   "retailer": "Ulta",
+   "store_url": "https://www.ulta.com/search?query=ULTA+Score+TULA+More"
+  },
+  {
+   "id": "Slickdeals:6632096864",
+   "source": "Slickdeals",
+   "title": "2-Fl Oz Pacifica Passion Fruit Perfume $8.99 w/ S&S",
+   "url": "https://slickdeals.net/f/20615163-2-fl-oz-pacifica-passion-fruit-perfume-8-99-w-s-s?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "created": 1798795593,
    "score": 0,
    "brands": [
-    "Benefit"
+    "Pacifica"
    ],
    "types": [],
    "type_labels": [],
-   "retailer": "Ulta",
-   "store_url": "https://www.ulta.com/search?query=Benefit"
+   "retailer": null,
+   "store_url": null
   },
   {
-   "id": "Hip2Save:9523556821",
+   "id": "Hip2Save:997440506",
    "source": "Hip2Save",
    "title": "Walmart Winter Beauty Box JUST $8.98 Shipped ($27 Value)",
    "url": "https://hip2save.com/deals/walmart-beauty-boxes/",
@@ -56,7 +73,7 @@
    "store_url": "https://www.walmart.com/search?q=Walmart+Winter+Beauty+Box"
   },
   {
-   "id": "Hip2Save:3080749350",
+   "id": "Hip2Save:5340848246",
    "source": "Hip2Save",
    "title": "Yesterday\u2019s Best Amazon Deals You Can Still Grab",
    "url": "https://hip2save.com/deals/amazon-top-sellers/",
@@ -69,7 +86,7 @@
    "store_url": "https://www.amazon.com/s?k=Yesterday+s+Best+Amazon"
   },
   {
-   "id": "Hip2Save:4763339486",
+   "id": "Hip2Save:308487795",
    "source": "Hip2Save",
    "title": "ULTA\u2019s Jumbo Haircare Event Is Here! Save on Redken, Biolage, Paul Mitchell, & More",
    "url": "https://hip2save.com/deals/ulta-jumbo-haircare-event/",
@@ -89,7 +106,7 @@
    "store_url": "https://www.ulta.com/search?query=Biolage"
   },
   {
-   "id": "Slickdeals:7773413667",
+   "id": "Slickdeals:3575162927",
    "source": "Slickdeals",
    "title": "Conair Instant Heat 1\" Flat Iron (Black) $9.99 + Free Shipping",
    "url": "https://slickdeals.net/f/20609814-conair-instant-heat-1-flat-iron-black-9-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -104,7 +121,7 @@
    "store_url": null
   },
   {
-   "id": "Slickdeals:9301075034",
+   "id": "Slickdeals:7237157831",
    "source": "Slickdeals",
    "title": "4-Qt Beautiful by Drew Barrymore Enameled Cast Iron Round Dutch Oven (Lavender) $29.98 + Free Shipping w/ Walmart+ or on $35+",
    "url": "https://slickdeals.net/f/20609775-4-qt-beautiful-by-drew-barrymore-enameled-cast-iron-round-dutch-oven-lavender-29-98-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -117,7 +134,7 @@
    "store_url": "https://www.walmart.com/search?q=Qt+Beautiful+by+Drew"
   },
   {
-   "id": "Hip2Save:7659549748",
+   "id": "Hip2Save:2902636175",
    "source": "Hip2Save",
    "title": "Kraft Mac & Cheese for 60\u00a2?! Amazon Has a HOT Stock-Up Deal!",
    "url": "https://hip2save.com/deals/kraft-mac-cheese/",
@@ -132,7 +149,7 @@
    "store_url": "https://www.amazon.com/s?k=MAC"
   },
   {
-   "id": "Hip2Save:6881090332",
+   "id": "Hip2Save:9149151825",
    "source": "Hip2Save",
    "title": "Up to 45% Off Kohl\u2019s Sephora Beauty Gift Sets | Save on Sol de Janeiro, LANEIGE & More",
    "url": "https://hip2save.com/deals/sephora-beauty-gift-sets/",
@@ -152,7 +169,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Laneige"
   },
   {
-   "id": "Hip2Save:7944579885",
+   "id": "Hip2Save:2809076264",
    "source": "Hip2Save",
    "title": "ULTA Clearance Finds Up to 75% Off! Makeup Deals Starting at Just $2",
    "url": "https://hip2save.com/deals/ulta-sale/",
@@ -171,7 +188,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Clearance+Finds+Makeup"
   },
   {
-   "id": "Hip2Save:5028715827",
+   "id": "Hip2Save:7508682819",
    "source": "Hip2Save",
    "title": "50% Off Beauty & Personal Care Gift Sets at Walmart",
    "url": "https://hip2save.com/deals/walmart-gift-sets/",
@@ -188,7 +205,7 @@
    "store_url": "https://www.walmart.com/search?q=Beauty+Personal+Care+Gift"
   },
   {
-   "id": "Slickdeals:5542941864",
+   "id": "Slickdeals:4963895360",
    "source": "Slickdeals",
    "title": "Year-End Sales Megathread 2026: Wayfair, Target, Old Navy, J.Crew, Nike, Best Buy & More",
    "url": "https://slickdeals.net/f/20600850-year-end-sales-megathread-2026-wayfair-target-old-navy-j-crew-nike-best-buy-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -201,7 +218,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Year+End+Sales+Megathread"
   },
   {
-   "id": "Slickdeals:5163993390",
+   "id": "Slickdeals:4499454121",
    "source": "Slickdeals",
    "title": "Sephora: Extra 20% Off Sale Items: Urban Decay Face Bond Luminizer Waterproof Glow Drops for Face + Body $6.80 + Free Shipping",
    "url": "https://slickdeals.net/f/20600184-sephora-extra-20-off-sale-items-urban-decay-face-bond-luminizer-waterproof-glow-drops-for-face-body-6-80-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -222,7 +239,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Urban+Decay"
   },
   {
-   "id": "Slickdeals:3296179367",
+   "id": "Slickdeals:4399879864",
    "source": "Slickdeals",
    "title": "[My Best Buy Plus / Total & Credit Cardmembers] Redeem Reward Points for Select E-Gift Cards at 40% Off (Sephora, Starbucks, AMC, Macy's & More)",
    "url": "https://slickdeals.net/f/20599335-my-best-buy-plus-total-credit-cardmembers-redeem-reward-points-for-select-e-gift-cards-at-40-off-sephora-starbucks-amc-macy-s-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -239,7 +256,7 @@
    "store_url": "https://www.sephora.com/search?keyword=My+Best+Plus+Total"
   },
   {
-   "id": "Slickdeals:6791026357",
+   "id": "Slickdeals:9903202115",
    "source": "Slickdeals",
    "title": "[Boxing Day 2026] Big Fudge 12\" Vinyl Record Premium Inner Sleeves, 25 Pack now 24% off at $12.99 (was $16.99) at Prism via Amazon",
    "url": "https://slickdeals.net/f/20599071-boxing-day-2026-big-fudge-12-vinyl-record-premium-inner-sleeves-25-pack-now-24-off-at-12-99-was-16-99-at-prism-via-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -256,7 +273,7 @@
    "store_url": "https://www.amazon.com/s?k=Boxing+Day+Big+Fudge"
   },
   {
-   "id": "Hip2Save:7246069295",
+   "id": "Hip2Save:658811535",
    "source": "Hip2Save",
    "title": "Amazon Stock-Up Deal: Dawn Powerwash Refills Up to 45% Off",
    "url": "https://hip2save.com/deals/dawn-powerwash-dish-spray/",
@@ -273,7 +290,7 @@
    "store_url": "https://www.amazon.com/s?k=Amazon+Stock+Dawn+Powerwash"
   },
   {
-   "id": "Slickdeals:6603246001",
+   "id": "Slickdeals:342245044",
    "source": "Slickdeals",
    "title": "[SnS] $5.22 or $4.94 | CeraVe Oil Control Shampoo, Clarifying Shampoo with Hyaluronic Acid, 12oz at Amazon",
    "url": "https://slickdeals.net/f/20598516-sns-5-22-or-4-94-cerave-oil-control-shampoo-clarifying-shampoo-with-hyaluronic-acid-12oz-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -288,7 +305,7 @@
    "store_url": "https://www.amazon.com/s?k=Cerave"
   },
   {
-   "id": "Hip2Save:8073955984",
+   "id": "Hip2Save:6033702236",
    "source": "Hip2Save",
    "title": "Amazon Deal: 3 Bottles of Mrs. Meyer\u2019s Hand Soap for Less Than the Price of One!",
    "url": "https://hip2save.com/deals/mrs-meyers-hand-soap/",
@@ -301,7 +318,7 @@
    "store_url": "https://www.amazon.com/s?k=Amazon+Bottles+Mrs+Meyer"
   },
   {
-   "id": "Hip2Save:4189429806",
+   "id": "Hip2Save:4765243354",
    "source": "Hip2Save",
    "title": "Up to 50% Off Target Beauty Gift Sets (Prices from $7!)",
    "url": "https://hip2save.com/deals/target-beauty-gift-sets/",
@@ -318,7 +335,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Target+Beauty+Gift+Sets"
   },
   {
-   "id": "Hip2Save:5076363133",
+   "id": "Hip2Save:9485919896",
    "source": "Hip2Save",
    "title": "HOT CVS Deals This Week | Score 9 Items Under $5 After Rewards (Tide, CeraVe, Crest & MORE)",
    "url": "https://hip2save.com/deals/cvs-deals-this-week/",
@@ -333,7 +350,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=Cerave"
   },
   {
-   "id": "Hip2Save:4308800916",
+   "id": "Hip2Save:9879487143",
    "source": "Hip2Save",
    "title": "Best Walgreens Weekly Ad Deals | $68 Worth Of Products Only $6.75 After Rewards",
    "url": "https://hip2save.com/deals/walgreens-weekly-ad/",
@@ -346,7 +363,7 @@
    "store_url": "https://www.walgreens.com/search/results.jsp?Ntt=Best+Walgreens+Weekly+Ad"
   },
   {
-   "id": "Hip2Save:627939661",
+   "id": "Hip2Save:3125689536",
    "source": "Hip2Save",
    "title": "Sephora Makeup From $2.80?! Score an Extra 20% Off Already Reduced Prices",
    "url": "https://hip2save.com/deals/kohls-sephora/",
@@ -363,7 +380,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Makeup+From+Score"
   },
   {
-   "id": "Hip2Save:1486552428",
+   "id": "Hip2Save:6976074982",
    "source": "Hip2Save",
    "title": "Walgreens Christmas Clearance | Up to 70% Off Candy, Decor, Beauty & More",
    "url": "https://hip2save.com/deals/walgreens-christmas-clearance/",
@@ -382,7 +399,7 @@
    "store_url": "https://www.walgreens.com/search/results.jsp?Ntt=Walgreens+Christmas+Clearance+Candy"
   },
   {
-   "id": "Hip2Save:3159728060",
+   "id": "Hip2Save:5323599159",
    "source": "Hip2Save",
    "title": "Amazon Gift Card Deals: Save Now & Stack With After-Christmas Sales!",
    "url": "https://hip2save.com/deals/discounted-gift-cards-amazon/",
@@ -395,7 +412,7 @@
    "store_url": "https://www.amazon.com/s?k=Amazon+Gift+Card+Save"
   },
   {
-   "id": "Hip2Save:4900591358",
+   "id": "Hip2Save:4903666601",
    "source": "Hip2Save",
    "title": "Today ONLY: BOGO 50% Off Hair Accessories on Target.com",
    "url": "https://hip2save.com/deals/target-daily-deals/",
@@ -414,7 +431,7 @@
    "store_url": "https://www.target.com/s?searchTerm=BOGO+Hair+Accessories+Target"
   },
   {
-   "id": "Hip2Save:1291352799",
+   "id": "Hip2Save:1679456749",
    "source": "Hip2Save",
    "title": "Up to 65% Off Joybright Beauty Gift Sets on ULTA.com (Today Only!)",
    "url": "https://hip2save.com/deals/ulta-joybright/",
@@ -431,7 +448,7 @@
    "store_url": "https://www.ulta.com/search?query=Joybright+Beauty+Gift+Sets"
   },
   {
-   "id": "Hip2Save:8959077003",
+   "id": "Hip2Save:2485171742",
    "source": "Hip2Save",
    "title": "Luxury Fragrance Gift Sets from $21.84 on ULTA.com | YSL, Burberry & More",
    "url": "https://hip2save.com/deals/ulta-fragrance/",
@@ -444,7 +461,7 @@
    "store_url": "https://www.ulta.com/search?query=Luxury+Fragrance+Gift+Sets"
   },
   {
-   "id": "Hip2Save:5083802340",
+   "id": "Hip2Save:4784691969",
    "source": "Hip2Save",
    "title": "9 Costco Protein Deals You Don\u2019t Want to Miss (Over $70 in Savings!)",
    "url": "https://hip2save.com/deals/costco-protein-products/",
@@ -457,7 +474,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Protein+You+Don"
   },
   {
-   "id": "Slickdeals:8161168053",
+   "id": "Slickdeals:1568181127",
    "source": "Slickdeals",
    "title": "Ulta 20% Off Fragrance with code FRAG20",
    "url": "https://slickdeals.net/f/20578491-ulta-20-off-fragrance-with-code-frag20?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -476,7 +493,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Fragrance+code+FRAG20"
   },
   {
-   "id": "Hip2Save:7694909167",
+   "id": "Hip2Save:4816486969",
    "source": "Hip2Save",
    "title": "First Aid Beauty Facial Cleanser Only $9 Shipped on Amazon (Reg. $29)",
    "url": "https://hip2save.com/deals/first-aid-beauty-face-cleanser/",
@@ -491,7 +508,7 @@
    "store_url": "https://www.amazon.com/s?k=First+Aid+Beauty"
   },
   {
-   "id": "Hip2Save:5698090029",
+   "id": "Hip2Save:7645611937",
    "source": "Hip2Save",
    "title": "Monopoly Deal: NFL Edition Card Game Just $3 on Amazon",
    "url": "https://hip2save.com/deals/monopoly-deal-card-game/",
@@ -504,7 +521,7 @@
    "store_url": "https://www.amazon.com/s?k=Monopoly+NFL+Edition+Card"
   },
   {
-   "id": "Hip2Save:9391179526",
+   "id": "Hip2Save:6227674447",
    "source": "Hip2Save",
    "title": "Buy 1, Get 1 50% Off CVS Beauty Gift Sets (Last Minute Gifts w/ Pickup!)",
    "url": "https://hip2save.com/deals/cvs-beauty-gift-sets/",
@@ -521,7 +538,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=CVS+Beauty+Gift+Sets"
   },
   {
-   "id": "Hip2Save:8084512086",
+   "id": "Hip2Save:274077387",
    "source": "Hip2Save",
    "title": "Shop Walmart Flash Deals (Up to 50% Off Fragrances, Home Items, Toys, & More)",
    "url": "https://hip2save.com/deals/walmart-flash-deals/",
@@ -538,7 +555,7 @@
    "store_url": "https://www.walmart.com/search?q=Shop+Walmart+Flash+Fragrances"
   },
   {
-   "id": "Slickdeals:8500575706",
+   "id": "Slickdeals:7652543209",
    "source": "Slickdeals",
    "title": "SINGER Heavy Duty 8832 Sewing Machine, Black $149.99 free Shipping or $139.99 in Warehouse Costco.com",
    "url": "https://slickdeals.net/f/20571231-singer-heavy-duty-8832-sewing-machine-black-149-99-free-shipping-or-139-99-in-warehouse-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -551,7 +568,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=SINGER+Heavy+Duty+Sewing"
   },
   {
-   "id": "Hip2Save:3296845183",
+   "id": "Hip2Save:2329482453",
    "source": "Hip2Save",
    "title": "Beautiful by Drew 2.5-Qt Slow Cooker Just $19.98 on Walmart.com (Selling FAST!)",
    "url": "https://hip2save.com/deals/beautiful-by-drew-barrymore-slow-cookers/",
@@ -564,7 +581,7 @@
    "store_url": "https://www.walmart.com/search?q=Beautiful+by+Drew+Qt"
   },
   {
-   "id": "Slickdeals:2506600132",
+   "id": "Slickdeals:8229268167",
    "source": "Slickdeals",
    "title": "Sephora: Extra 20% Off Fragrances: 3.4-Oz Valentino Born in Roma Hair & Body Mist (Various) $31.20 & More + Free Shipping",
    "url": "https://slickdeals.net/f/20568960-sephora-extra-20-off-fragrances-3-4-oz-valentino-born-in-roma-hair-body-mist-various-31-20-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -581,7 +598,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Extra+Fragrances+Oz"
   },
   {
-   "id": "Hip2Save:6884150745",
+   "id": "Hip2Save:5820454704",
    "source": "Hip2Save",
    "title": "Have You Seen the NEW Dove Beauty Capsule Collection at Target?",
    "url": "https://hip2save.com/deals/target-dove-beauty-capsule-collection/",
@@ -594,7 +611,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Have+You+Seen+Dove"
   },
   {
-   "id": "Hip2Save:1476702600",
+   "id": "Hip2Save:2726944173",
    "source": "Hip2Save",
    "title": "5 ULTA Sweet & Shimmer Minis Only $10 (Just $2 Each) | Last-Minute Stocking Stuffers",
    "url": "https://hip2save.com/deals/ulta-beauty-sweet-and-shimmer/",
@@ -607,7 +624,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Sweet+Shimmer+Minis"
   },
   {
-   "id": "Slickdeals:9259296895",
+   "id": "Slickdeals:6306687581",
    "source": "Slickdeals",
    "title": "+ $10 GiftCards.com gift card with purchase of $100 Home Depot, Starbucks, Sephora, and Instacart gift cards",
    "url": "https://slickdeals.net/f/20565003-10-giftcards-com-gift-card-with-purchase-of-100-home-depot-starbucks-sephora-and-instacart-gift-cards?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -620,7 +637,7 @@
    "store_url": "https://www.sephora.com/search?keyword=GiftCards+com+gift+card"
   },
   {
-   "id": "Hip2Save:8172241618",
+   "id": "Hip2Save:1072567339",
    "source": "Hip2Save",
    "title": "Monopoly KPop Demon Hunters Board Game Just $19.99 on Amazon",
    "url": "https://hip2save.com/deals/monopoly-deal-k-pop-demon-hunters/",
@@ -633,7 +650,7 @@
    "store_url": "https://www.amazon.com/s?k=Monopoly+KPop+Demon+Hunters"
   },
   {
-   "id": "Hip2Save:873368124",
+   "id": "Hip2Save:9284938022",
    "source": "Hip2Save",
    "title": "Rare Savings on Kohl\u2019s Sephora Fragrances | Sol de Janeiro Gift Set Just $16",
    "url": "https://hip2save.com/deals/sephora-perfume/",
@@ -648,7 +665,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sol+De+Janeiro"
   },
   {
-   "id": "Slickdeals:9113945434",
+   "id": "Slickdeals:3260824137",
    "source": "Slickdeals",
    "title": "Select DoorDash DashPass Members: 20% Off Flash Sale on Select Digital Gift Cards (Xbox, Google Play, Ulta Beauty) & More",
    "url": "https://slickdeals.net/f/20556048-select-doordash-dashpass-members-20-off-flash-sale-on-select-digital-gift-cards-xbox-google-play-ulta-beauty-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -667,7 +684,7 @@
    "store_url": "https://www.ulta.com/search?query=Select+DoorDash+DashPass+Members"
   },
   {
-   "id": "Slickdeals:57025956",
+   "id": "Slickdeals:6772537355",
    "source": "Slickdeals",
    "title": "Yves Saint Laurent Black Opium + 7-Piece Gift $68.5",
    "url": "https://slickdeals.net/f/20555856-yves-saint-laurent-black-opium-7-piece-gift-68-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -682,7 +699,7 @@
    "store_url": null
   },
   {
-   "id": "Slickdeals:2717253622",
+   "id": "Slickdeals:4731012419",
    "source": "Slickdeals",
    "title": "$42.50 | $50 Ulta Beauty eGift Card at Amazon",
    "url": "https://slickdeals.net/f/20552952-42-50-50-ulta-beauty-egift-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -695,7 +712,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+eGift+Card"
   },
   {
-   "id": "Hip2Save:4048300029",
+   "id": "Hip2Save:4219402003",
    "source": "Hip2Save",
    "title": "$50 ULTA Beauty Singing eGift Card Only $42.50 on Amazon (Such a Fun Gift!)",
    "url": "https://hip2save.com/deals/ulta-gift-card/",
@@ -708,7 +725,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Singing+eGift"
   },
   {
-   "id": "Hip2Save:7639426626",
+   "id": "Hip2Save:2100843549",
    "source": "Hip2Save",
    "title": "RARE ULTA Coupons for Rewards Members (Includes Prestige & Fragrance!)",
    "url": "https://hip2save.com/deals/ulta-promo/",
@@ -721,7 +738,7 @@
    "store_url": "https://www.ulta.com/search?query=RARE+ULTA+Coupons+Rewards"
   },
   {
-   "id": "Slickdeals:6476471735",
+   "id": "Slickdeals:4498181321",
    "source": "Slickdeals",
    "title": "Ulta.com $15 off any purchase when you spend $75.*+ use code CHEER",
    "url": "https://slickdeals.net/f/20542443-ulta-com-15-off-any-purchase-when-you-spend-75-use-code-cheer?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -740,7 +757,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+com+any+purchase"
   },
   {
-   "id": "Slickdeals:9058112492",
+   "id": "Slickdeals:1345742804",
    "source": "Slickdeals",
    "title": "Shark SpeedStyle Pro Hair Dryer System Plus Storage Bag $159.99 free shipping Costco.com",
    "url": "https://slickdeals.net/f/20541036-shark-speedstyle-pro-hair-dryer-system-plus-storage-bag-159-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -755,7 +772,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Shark"
   },
   {
-   "id": "Hip2Save:6281864333",
+   "id": "Hip2Save:4734534824",
    "source": "Hip2Save",
    "title": "These Easy CVS Beauty Deals Are PERFECT Stocking Stuffers",
    "url": "https://hip2save.com/deals/cvs-beauty/",
@@ -768,7 +785,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=These+Easy+CVS+Beauty"
   },
   {
-   "id": "Slickdeals:9733984397",
+   "id": "Slickdeals:1863460180",
    "source": "Slickdeals",
    "title": "Ulta Beauty $50 Physical Gift Card $42.50 + Free Shipping",
    "url": "https://slickdeals.net/f/20530500-ulta-beauty-50-physical-gift-card-42-50-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -781,7 +798,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+Physical+Gift"
   },
   {
-   "id": "Slickdeals:4502800863",
+   "id": "Slickdeals:7441254662",
    "source": "Slickdeals",
    "title": "ULTA $50 EGC for $42.50 AMAZON",
    "url": "https://slickdeals.net/f/20530272-ulta-50-egc-for-42-50-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -794,7 +811,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+EGC+AMAZON"
   },
   {
-   "id": "Slickdeals:717299784",
+   "id": "Slickdeals:3883567663",
    "source": "Slickdeals",
    "title": "Sephora Extra 20% Off All Scents: Vacation Body Mist $9.60 & More + Free Shipping",
    "url": "https://slickdeals.net/f/20529981-sephora-extra-20-off-all-scents-vacation-body-mist-9-60-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -811,7 +828,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Extra+All+Scents"
   },
   {
-   "id": "Hip2Save:5065105986",
+   "id": "Hip2Save:6563689957",
    "source": "Hip2Save",
    "title": "Buy 1, Get 1 50% Off Holiday Beauty Gift Sets on CVS.com",
    "url": "https://hip2save.com/deals/cvs-holiday-gift-set/",
@@ -828,7 +845,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=Holiday+Beauty+Gift+Sets"
   },
   {
-   "id": "Hip2Save:5764270945",
+   "id": "Hip2Save:4025702097",
    "source": "Hip2Save",
    "title": "New Target Circle Offers: Save on Beauty, Pet, Homecare & More",
    "url": "https://hip2save.com/deals/target-circle-bonus-offer/",
@@ -841,7 +858,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Target+Circle+Offers+Save"
   },
   {
-   "id": "Hip2Save:4773720608",
+   "id": "Hip2Save:3011745245",
    "source": "Hip2Save",
    "title": "This Walgreens B1G2 Wood Photo Ornaments Deal is BACK (Just in Time for Last-Minute Gifting!)",
    "url": "https://hip2save.com/deals/walgreens-wood-ornaments/",
@@ -854,7 +871,7 @@
    "store_url": "https://www.walgreens.com/search/results.jsp?Ntt=This+Walgreens+B1G2+Wood"
   },
   {
-   "id": "Hip2Save:5027508361",
+   "id": "Hip2Save:2764239787",
    "source": "Hip2Save",
    "title": "Calling All e.l.f. Fans! Build Your Own Beauty Bundle & Score Up to $22 in FREE Gifts",
    "url": "https://hip2save.com/deals/elf-cosmetics/",
@@ -869,7 +886,7 @@
    "store_url": null
   },
   {
-   "id": "Hip2Save:9423655122",
+   "id": "Hip2Save:4872509918",
    "source": "Hip2Save",
    "title": "ULTA Has a NEW Sparkly Shopping Bag Squishy \u2013 Here\u2019s How to Get It TODAY Only!",
    "url": "https://hip2save.com/deals/ulta-squishy/",
@@ -882,7 +899,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Has+Sparkly+Shopping"
   },
   {
-   "id": "Slickdeals:4067373975",
+   "id": "Slickdeals:5701248536",
    "source": "Slickdeals",
    "title": "Ulta Beauty The Magic Starts With You Sweepstakes (Purchase or mail) ~ 12/26/2026",
    "url": "https://slickdeals.net/f/20518869-ulta-beauty-the-magic-starts-with-you-sweepstakes-purchase-or-mail-12-26-2026?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -895,7 +912,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+Magic+Starts"
   },
   {
-   "id": "Slickdeals:274567707",
+   "id": "Slickdeals:8709985628",
    "source": "Slickdeals",
    "title": "KidKraft Pop-Up-N-Play Wooden Dollhouse COSTCO $49.97",
    "url": "https://slickdeals.net/f/20516766-kidkraft-pop-up-n-play-wooden-dollhouse-costco-49-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -908,7 +925,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=KidKraft+Pop+N+Play"
   },
   {
-   "id": "Slickdeals:9827471047",
+   "id": "Slickdeals:9365804150",
    "source": "Slickdeals",
    "title": "Ulta.com Up to $20 off select purchases+ Includes prestige brands & fragrance! Use code MAGIC",
    "url": "https://slickdeals.net/f/20514087-ulta-com-up-to-20-off-select-purchases-includes-prestige-brands-fragrance-use-code-magic?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -927,7 +944,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+com+select+purchases"
   },
   {
-   "id": "Slickdeals:3992292616",
+   "id": "Slickdeals:3319265898",
    "source": "Slickdeals",
    "title": "Dyson Airwrap ID\u2122  Multi-Styler and Dryer for Curly to Coily Hair $499.00",
    "url": "https://slickdeals.net/f/20513154-dyson-airwrap-id-multi-styler-and-dryer-for-curly-to-coily-hair-499-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -942,7 +959,7 @@
    "store_url": null
   },
   {
-   "id": "Hip2Save:3392049323",
+   "id": "Hip2Save:1908518683",
    "source": "Hip2Save",
    "title": "Feed 10 People Christmas Dinner for Just $25 With This Walmart Deal!",
    "url": "https://hip2save.com/deals/walmart-holiday-meal/",
@@ -955,7 +972,7 @@
    "store_url": "https://www.walmart.com/search?q=Feed+People+Christmas+Dinner"
   },
   {
-   "id": "Hip2Save:6081574206",
+   "id": "Hip2Save:2797641165",
    "source": "Hip2Save",
    "title": "Walmart 12 Days of Beauty Advent Calendar Just $49.97 Shipped (Over $100 Value!)",
    "url": "https://hip2save.com/deals/walmart-beauty-advent-calendar/",
@@ -968,7 +985,7 @@
    "store_url": "https://www.walmart.com/search?q=Walmart+Days+Beauty+Advent"
   },
   {
-   "id": "Hip2Save:4314811641",
+   "id": "Hip2Save:4975965165",
    "source": "Hip2Save",
    "title": "FOUR DAISE Exfoliating Body Scrubs Just $21.96 on CVS.com ($5.49 Each!)",
    "url": "https://hip2save.com/deals/daise-beauty/",
@@ -981,7 +998,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=FOUR+DAISE+Exfoliating+Body"
   },
   {
-   "id": "Hip2Save:9606008879",
+   "id": "Hip2Save:9702192508",
    "source": "Hip2Save",
    "title": "Shark Glam Hair Styling System Just $279.99 Shipped on Ulta.com (Reg. $450)",
    "url": "https://hip2save.com/deals/shark-glam/",
@@ -996,7 +1013,7 @@
    "store_url": "https://www.ulta.com/search?query=Shark"
   },
   {
-   "id": "Slickdeals:3614393052",
+   "id": "Slickdeals:4811406061",
    "source": "Slickdeals",
    "title": "Dollar General Gift Card sale December 11 Roblox McDonalds Dicks Xbox Applebees Chilis Ulta Nintendo Academy Taco Bell Darden Restaurants",
    "url": "https://slickdeals.net/f/20484714-dollar-general-gift-card-sale-december-11-roblox-mcdonalds-dicks-xbox-applebees-chilis-ulta-nintendo-academy-taco-bell-darden-restaurants?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1013,7 +1030,7 @@
    "store_url": "https://www.ulta.com/search?query=Dollar+General+Gift+Card"
   },
   {
-   "id": "Slickdeals:849105442",
+   "id": "Slickdeals:7146553274",
    "source": "Slickdeals",
    "title": "Ulta.com 20% off when you buy online and pick up in store \u2013 Use code HOLIDAY20 plus free gift with select $85 shipped purchase",
    "url": "https://slickdeals.net/f/20479344-ulta-com-20-off-when-you-buy-online-and-pick-up-in-store-use-code-holiday20-plus-free-gift-with-select-85-shipped-purchase?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1034,7 +1051,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+com+when+you"
   },
   {
-   "id": "Hip2Save:3068630675",
+   "id": "Hip2Save:9272830850",
    "source": "Hip2Save",
    "title": "Discounted Gift Cards for DashPass Members | Bath & Body Works, ULTA & More",
    "url": "https://hip2save.com/deals/doordash-gift-card/",
@@ -1047,7 +1064,7 @@
    "store_url": "https://www.ulta.com/search?query=Discounted+Gift+Cards+DashPass"
   },
   {
-   "id": "Slickdeals:8727011536",
+   "id": "Slickdeals:3016497781",
    "source": "Slickdeals",
    "title": "Sephora Beauty Insider Sale 20% Off Purchase + Free Shipping",
    "url": "https://slickdeals.net/f/20476041-sephora-beauty-insider-sale-20-off-purchase-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1066,7 +1083,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Beauty+Insider+Purchase"
   },
   {
-   "id": "Slickdeals:1915208520",
+   "id": "Slickdeals:418906697",
    "source": "Slickdeals",
    "title": "Essence Lash Princess Mascara Holiday Gift Set $8.39 + Free Store Pickup at Ulta",
    "url": "https://slickdeals.net/f/20475246-essence-lash-princess-mascara-holiday-gift-set-8-39-free-store-pickup-at-ulta?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1081,7 +1098,7 @@
    "store_url": "https://www.ulta.com/search?query=Essence"
   },
   {
-   "id": "Slickdeals:4310901435",
+   "id": "Slickdeals:3473868588",
    "source": "Slickdeals",
    "title": "Marc Jacobs Daisy Murakami Pink Eau de Parfum with Coconut, 1.6oz $65 at Sephora, Free Shipping",
    "url": "https://slickdeals.net/f/20470743-marc-jacobs-daisy-murakami-pink-eau-de-parfum-with-coconut-1-6oz-65-at-sephora-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1094,7 +1111,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Marc+Jacobs+Daisy+Murakami"
   },
   {
-   "id": "Slickdeals:7959049720",
+   "id": "Slickdeals:7016520990",
    "source": "Slickdeals",
    "title": "Select Xfinity Rewards Members: $10  eGift Cards Ulta and $10 Amazon book credit",
    "url": "https://slickdeals.net/f/20468526-select-xfinity-rewards-members-10-egift-cards-ulta-and-10-amazon-book-credit?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1107,7 +1124,7 @@
    "store_url": "https://www.ulta.com/search?query=Select+Xfinity+Rewards+Members"
   },
   {
-   "id": "Hip2Save:4716078215",
+   "id": "Hip2Save:2535054498",
    "source": "Hip2Save",
    "title": "Last Chance to Score These 15 Top Walmart Cyber Monday Deals!",
    "url": "https://hip2save.com/deals/walmart-cyber-monday/",
@@ -1120,7 +1137,7 @@
    "store_url": "https://www.walmart.com/search?q=Last+Chance+Score+These"
   },
   {
-   "id": "Hip2Save:9378985764",
+   "id": "Hip2Save:4209439757",
    "source": "Hip2Save",
    "title": "Gua Sha & Jade Roller Set Just $4.39 on Amazon | Beauty Lovers Stocking Stuffer",
    "url": "https://hip2save.com/product-reviews/gua-sha-skincare-tool/",
@@ -1133,7 +1150,7 @@
    "store_url": "https://www.amazon.com/s?k=Gua+Sha+Jade+Roller"
   },
   {
-   "id": "Hip2Save:888587372",
+   "id": "Hip2Save:4765807464",
    "source": "Hip2Save",
    "title": "ULTA Daisy Delight Beauty Box Only $17.99 (Over $133 Value!) \u2013 Will Sell Out!",
    "url": "https://hip2save.com/deals/ulta-beauty-box/",
@@ -1146,7 +1163,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Daisy+Delight+Beauty"
   },
   {
-   "id": "Slickdeals:368033138",
+   "id": "Slickdeals:4113631157",
    "source": "Slickdeals",
    "title": "JoyBright by Ulta Beauty: Over 40% Off Lip Balm, Skin Care & Makeup Kits from $5.76 & More + Free Store Pickup at Ulta",
    "url": "https://slickdeals.net/f/20460318-joybright-by-ulta-beauty-over-40-off-lip-balm-skin-care-makeup-kits-from-5-76-more-free-store-pickup-at-ulta?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1163,7 +1180,7 @@
    "store_url": "https://www.ulta.com/search?query=JoyBright+by+Ulta+Beauty"
   },
   {
-   "id": "Hip2Save:5823981857",
+   "id": "Hip2Save:226149580",
    "source": "Hip2Save",
    "title": "Stock Up on Beauty & Get $10 Amazon Credit!",
    "url": "https://hip2save.com/deals/amazon-beauty/",
@@ -1176,7 +1193,7 @@
    "store_url": "https://www.amazon.com/s?k=Stock+Beauty+Amazon+Credit"
   },
   {
-   "id": "Hip2Save:1912988600",
+   "id": "Hip2Save:5093408519",
    "source": "Hip2Save",
    "title": "10 Amazon Cyber Monday Deals Our Team Actually Owns & Loves",
    "url": "https://hip2save.com/deals/amazon-cyber-monday-team-faves/",
@@ -1189,7 +1206,7 @@
    "store_url": "https://www.amazon.com/s?k=Amazon+Cyber+Monday+Our"
   },
   {
-   "id": "Hip2Save:5104329374",
+   "id": "Hip2Save:6067621732",
    "source": "Hip2Save",
    "title": "Best Amazon Cyber Monday Deals | Up to 65% Off Beauty, Tech, Toys & More",
    "url": "https://hip2save.com/deals/amazon-cyber-monday/",
@@ -1206,7 +1223,7 @@
    "store_url": "https://www.amazon.com/s?k=Best+Amazon+Cyber+Monday"
   },
   {
-   "id": "Hip2Save:405886774",
+   "id": "Hip2Save:5707792410",
    "source": "Hip2Save",
    "title": "ELEMIS Cyber Monday Deals on Amazon \u2013 Up to 43% Off Luxury Skincare!",
    "url": "https://hip2save.com/deals/elemis-amazon/",
@@ -1225,7 +1242,7 @@
    "store_url": "https://www.amazon.com/s?k=Elemis"
   },
   {
-   "id": "Hip2Save:5902121311",
+   "id": "Hip2Save:5475079376",
    "source": "Hip2Save",
    "title": "ULTA Cyber Monday Sale + RARE Coupon = Hot Deals on tarte, Sol de Janeiro & More",
    "url": "https://hip2save.com/deals/ulta-cyber-monday/",
@@ -1247,7 +1264,7 @@
    "store_url": "https://www.ulta.com/search?query=Sol+De+Janeiro"
   },
   {
-   "id": "Hip2Save:6325004815",
+   "id": "Hip2Save:2567046399",
    "source": "Hip2Save",
    "title": "Rare Costco Membership Deal + FREE $45 Costco Shop Card",
    "url": "https://hip2save.com/deals/groupon-costco/",
@@ -1260,7 +1277,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Rare+Costco+Membership+Costco"
   },
   {
-   "id": "Hip2Save:1292913178",
+   "id": "Hip2Save:9997645303",
    "source": "Hip2Save",
    "title": "Bloom Pop Cyber Monday Amazon Deal: Up to 40% Off Prebiotic Soda (Collin Is Obsessed!)",
    "url": "https://hip2save.com/deals/bloom-pop/",
@@ -1277,7 +1294,7 @@
    "store_url": "https://www.amazon.com/s?k=Bloom+Pop+Cyber+Monday"
   },
   {
-   "id": "Hip2Save:9808813474",
+   "id": "Hip2Save:9071156543",
    "source": "Hip2Save",
    "title": "ULTA Beauty Advent Calendars Start UNDER $10",
    "url": "https://hip2save.com/deals/ulta-advent-calendars/",
@@ -1290,7 +1307,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Advent+Calendars"
   },
   {
-   "id": "Slickdeals:6678725465",
+   "id": "Slickdeals:40589809",
    "source": "Slickdeals",
    "title": "Sephora Favorites Gleamy Dreamy Makeup Kit $35 + Free Shipping",
    "url": "https://slickdeals.net/f/20437635-sephora-favorites-gleamy-dreamy-makeup-kit-35-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1303,7 +1320,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Gleamy+Dreamy"
   },
   {
-   "id": "Hip2Save:5919887361",
+   "id": "Hip2Save:2445452739",
    "source": "Hip2Save",
    "title": "Last Chance: These Walmart Black Friday Deals End Tonight!",
    "url": "https://hip2save.com/deals/walmart-black-friday/",
@@ -1316,7 +1333,7 @@
    "store_url": "https://www.walmart.com/search?q=Last+Chance+These+Walmart"
   },
   {
-   "id": "Slickdeals:7308660770",
+   "id": "Slickdeals:1639815341",
    "source": "Slickdeals",
    "title": "Shark SpeedStyle Pro Hair Dryer System Plus Storage Bag $159.99 Free Shipping Costco.xom",
    "url": "https://slickdeals.net/f/20434083-shark-speedstyle-pro-hair-dryer-system-plus-storage-bag-159-99-free-shipping-costco-xom?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1331,7 +1348,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Shark"
   },
   {
-   "id": "Hip2Save:834890058",
+   "id": "Hip2Save:4158854817",
    "source": "Hip2Save",
    "title": "Target\u2019s Black Friday Deals End TONIGHT | Up to 50% Off Toys, Christmas Decor & More",
    "url": "https://hip2save.com/deals/target-black-friday/",
@@ -1348,7 +1365,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Target+s+Black+Friday"
   },
   {
-   "id": "Slickdeals:8659546480",
+   "id": "Slickdeals:1413825482",
    "source": "Slickdeals",
    "title": "Sephora at Kohls Giveaway Saturday 11/28",
    "url": "https://slickdeals.net/f/20425650-sephora-at-kohls-giveaway-saturday-11-28?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1361,7 +1378,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Kohls+Giveaway+Saturday"
   },
   {
-   "id": "Hip2Save:6242851205",
+   "id": "Hip2Save:2907687817",
    "source": "Hip2Save",
    "title": "ULTA Black Friday Sale | 90\u00a2 Sweet & Shimmers, $5 Gift Sets, + FREE Robe w/ Fragrance Purchase \u2013 Today Only!",
    "url": "https://hip2save.com/deals/ulta-black-friday/",
@@ -1378,7 +1395,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Black+Friday+Sweet"
   },
   {
-   "id": "Slickdeals:9192931141",
+   "id": "Slickdeals:4953369758",
    "source": "Slickdeals",
    "title": "Capital One Venture X Rewards (Miles Redemption): 25% Off Select Gift Cards ($25\u2013$200) \u2014 Apple, DoorDash, Sephora, Wayfair, One4all & More (YMMV)",
    "url": "https://slickdeals.net/f/20421762-capital-one-venture-x-rewards-miles-redemption-25-off-select-gift-cards-25-200-apple-doordash-sephora-wayfair-one4all-more-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1395,7 +1412,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Capital+Venture+X+Rewards"
   },
   {
-   "id": "Hip2Save:5578814992",
+   "id": "Hip2Save:6471991588",
    "source": "Hip2Save",
    "title": "40% Off Sol de Janeiro Black Friday Sale + Free Beauty Bag AND Body Butter",
    "url": "https://hip2save.com/deals/sol-de-janeiro-black-friday/",
@@ -1418,7 +1435,7 @@
    "store_url": null
   },
   {
-   "id": "Slickdeals:2024361786",
+   "id": "Slickdeals:7759630858",
    "source": "Slickdeals",
    "title": "Sephora Black Friday Sale: 50% Off Select Beauty Items + Free Store Pickup or Free Shipping",
    "url": "https://slickdeals.net/f/20420961-sephora-black-friday-sale-50-off-select-beauty-items-free-store-pickup-or-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1437,7 +1454,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Black+Friday+Select"
   },
   {
-   "id": "Hip2Save:9677177848",
+   "id": "Hip2Save:2626318267",
    "source": "Hip2Save",
    "title": "Amazon Black Friday Deal | Collin\u2019s Countertop-Worthy Large Metal Colander",
    "url": "https://hip2save.com/deals/amazon-colander/",
@@ -1450,7 +1467,7 @@
    "store_url": "https://www.amazon.com/s?k=Amazon+Black+Friday+Collin"
   },
   {
-   "id": "Hip2Save:8017834979",
+   "id": "Hip2Save:6103432210",
    "source": "Hip2Save",
    "title": "*Rare* Price Drop on the BEST Self-Tanner for Amazon Prime Members",
    "url": "https://hip2save.com/deals/beauty-by-earth-self-tanner/",
@@ -1463,7 +1480,7 @@
    "store_url": "https://www.amazon.com/s?k=Rare+Price+Drop+BEST"
   },
   {
-   "id": "Hip2Save:3059092825",
+   "id": "Hip2Save:7698184242",
    "source": "Hip2Save",
    "title": "CVS Black Friday Deal: Philips Norelco OneBlade Gift Sets Only $9.99 Each (Must Buy 2)",
    "url": "https://hip2save.com/deals/philips-norelco-oneblade/",
@@ -1476,7 +1493,7 @@
    "store_url": "https://www.cvs.com/search?searchTerm=CVS+Black+Friday+Philips"
   },
   {
-   "id": "Hip2Save:3634353580",
+   "id": "Hip2Save:9060184160",
    "source": "Hip2Save",
    "title": "Target Black Friday Deal | Room Essentials Bath Towels Just $2",
    "url": "https://hip2save.com/deals/target-bath-towels/",
@@ -1489,7 +1506,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Target+Black+Friday+Room"
   },
   {
-   "id": "Hip2Save:6926057394",
+   "id": "Hip2Save:534384084",
    "source": "Hip2Save",
    "title": "40% Off Beauty Advent Calendars on Target.com",
    "url": "https://hip2save.com/deals/target-beauty-advent-calendar/",
@@ -1506,7 +1523,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Beauty+Advent+Calendars+Target"
   },
   {
-   "id": "Hip2Save:2704606902",
+   "id": "Hip2Save:1351622184",
    "source": "Hip2Save",
    "title": "Beauty of Joseon Skincare from $11 Shipped on Amazon",
    "url": "https://hip2save.com/deals/beauty-of-joseon/",
@@ -1519,7 +1536,7 @@
    "store_url": "https://www.amazon.com/s?k=Beauty+Joseon+Skincare+from"
   },
   {
-   "id": "Slickdeals:6140700826",
+   "id": "Slickdeals:9781245802",
    "source": "Slickdeals",
    "title": "Ulta Beauty - Four $50 eGift Cards + One $40 eGift Card ($240 Total) for $199.99 Available through 11/26/26. While supplies last. Costco.com",
    "url": "https://slickdeals.net/f/20399355-ulta-beauty-four-50-egift-cards-one-40-egift-card-240-total-for-199-99-available-through-11-26-26-while-supplies-last-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1532,7 +1549,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+Four+eGift"
   },
   {
-   "id": "Hip2Save:7605131592",
+   "id": "Hip2Save:7461631053",
    "source": "Hip2Save",
    "title": "Walmart Black Friday Deal: Huffy Kids Bikes Just $54 Shipped",
    "url": "https://hip2save.com/deals/huffy-bikes/",
@@ -1545,7 +1562,7 @@
    "store_url": "https://www.walmart.com/search?q=Walmart+Black+Friday+Huffy"
   },
   {
-   "id": "Hip2Save:9848922665",
+   "id": "Hip2Save:6277235965",
    "source": "Hip2Save",
    "title": "Price Drop: ULTA Mini Tote Keychain ONLY $2.70",
    "url": "https://hip2save.com/deals/ulta-mini-tote-keychain/",
@@ -1558,7 +1575,7 @@
    "store_url": "https://www.ulta.com/search?query=Price+Drop+ULTA+Mini"
   },
   {
-   "id": "Hip2Save:8596873940",
+   "id": "Hip2Save:3730158742",
    "source": "Hip2Save",
    "title": "Meta Quest VR Headset Just $297.49 at Target + $50 Gift Card (Best Deal!)",
    "url": "https://hip2save.com/deals/meta-quest/",
@@ -1571,7 +1588,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Meta+Quest+VR+Headset"
   },
   {
-   "id": "Slickdeals:1378143482",
+   "id": "Slickdeals:2388800635",
    "source": "Slickdeals",
    "title": "Costco Members: 10-Pc Circulon Premier Professional w/ LaserDefense Ceramic Cookware Set - $129.99 Free Shipping",
    "url": "https://slickdeals.net/f/20392098-costco-members-10-pc-circulon-premier-professional-w-laserdefense-ceramic-cookware-set-129-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1584,7 +1601,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Members+Pc+Circulon"
   },
   {
-   "id": "Hip2Save:5164806142",
+   "id": "Hip2Save:9159062235",
    "source": "Hip2Save",
    "title": "ULTA Has the Best Deal on the Shark Glam Multi-Styler + FREE Makeup Gift Set ($65 Value)",
    "url": "https://hip2save.com/deals/ulta-shark-glam/",
@@ -1603,7 +1620,7 @@
    "store_url": "https://www.ulta.com/search?query=Shark"
   },
   {
-   "id": "Hip2Save:3488254540",
+   "id": "Hip2Save:6176238653",
    "source": "Hip2Save",
    "title": "RARE Black Friday Amazon Deal! 20% Off SALTT Zero Sugar Electrolyte Packets (We Love Grape!)",
    "url": "https://hip2save.com/deals/saltt-electrolyte-packets/",
@@ -1620,7 +1637,7 @@
    "store_url": "https://www.amazon.com/s?k=RARE+Black+Friday+Amazon"
   },
   {
-   "id": "Hip2Save:5885293593",
+   "id": "Hip2Save:2507343432",
    "source": "Hip2Save",
    "title": "Walmart onn TV Black Friday Deals | Prices from $89.99 Shipped",
    "url": "https://hip2save.com/deals/onn-tv/",
@@ -1633,7 +1650,7 @@
    "store_url": "https://www.walmart.com/search?q=Walmart+onn+TV+Black"
   },
   {
-   "id": "Hip2Save:4064555188",
+   "id": "Hip2Save:5925358309",
    "source": "Hip2Save",
    "title": "ULTA Perfume Deal Is INSANE! Save $73 on Flowerbomb + Get 3 FREE Gifts",
    "url": "https://hip2save.com/deals/viktor-rolf-flowerbomb-eau-de-parfum/",
@@ -1646,7 +1663,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Perfume+Is+INSANE"
   },
   {
-   "id": "Hip2Save:7880933268",
+   "id": "Hip2Save:8482964312",
    "source": "Hip2Save",
    "title": "Sephora Advent Calendar Just $42 on Kohls.com ($190 Value)",
    "url": "https://hip2save.com/deals/sephora-advent-calendars/",
@@ -1659,7 +1676,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Advent+Calendar+Just"
   },
   {
-   "id": "Hip2Save:5556579379",
+   "id": "Hip2Save:1165099766",
    "source": "Hip2Save",
    "title": "ULTA\u2019s Sample Kits Always Sell Out & They Start at $17!",
    "url": "https://hip2save.com/deals/ulta-sample-kits/",
@@ -1672,7 +1689,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+s+Sample+Kits"
   },
   {
-   "id": "Hip2Save:8461637331",
+   "id": "Hip2Save:879924356",
    "source": "Hip2Save",
    "title": "LAST CHANCE: BOGO ULTA Minis | Too Faced, Anastasia, tarte & More",
    "url": "https://hip2save.com/deals/ulta-beauty-minis/",
@@ -1692,7 +1709,7 @@
    "store_url": "https://www.ulta.com/search?query=Tarte"
   },
   {
-   "id": "Slickdeals:2748990853",
+   "id": "Slickdeals:5782904076",
    "source": "Slickdeals",
    "title": "Dove Moisturizing Beauty Bar Soap Shea, 3.75 oz, 16 Bars $17.49 Free Delivery Costco.com",
    "url": "https://slickdeals.net/f/20269941-dove-moisturizing-beauty-bar-soap-shea-3-75-oz-16-bars-17-49-free-delivery-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1705,7 +1722,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Dove+Moisturizing+Beauty+Bar"
   },
   {
-   "id": "Hip2Save:872835211",
+   "id": "Hip2Save:7085896487",
    "source": "Hip2Save",
    "title": "GO! ULTA\u2019s 25 Days of Beauty Advent Calendar Just $130 Shipped ($440 Value!)",
    "url": "https://hip2save.com/deals/ulta-beauty-advent-calendar/",
@@ -1718,7 +1735,7 @@
    "store_url": "https://www.ulta.com/search?query=GO+ULTA+s+Days"
   },
   {
-   "id": "Hip2Save:8544665151",
+   "id": "Hip2Save:5411243892",
    "source": "Hip2Save",
    "title": "Get THREE High-Value Freebies Just for Buying Perfume at ULTA",
    "url": "https://hip2save.com/deals/valentino-perfume/",
@@ -1731,7 +1748,7 @@
    "store_url": "https://www.ulta.com/search?query=THREE+High+Value+Freebies"
   },
   {
-   "id": "Slickdeals:5818995750",
+   "id": "Slickdeals:7699615733",
    "source": "Slickdeals",
    "title": "Tramontina 4-quart & 6-quart Enameled Cast Iron Round Dutch Oven, 2-pack Dark Red or Beige $64.99 Free Shipping Costco.com",
    "url": "https://slickdeals.net/f/20243865-tramontina-4-quart-6-quart-enameled-cast-iron-round-dutch-oven-2-pack-dark-red-or-beige-64-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1744,7 +1761,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Tramontina+quart+quart+Enameled"
   },
   {
-   "id": "Hip2Save:7651828022",
+   "id": "Hip2Save:3398086495",
    "source": "Hip2Save",
    "title": "ARMANI Acqua di Gioia Eau de Parfum Only $60 Shipped on ULTA.com (Reg. $120) + Free Gift!",
    "url": "https://hip2save.com/deals/armani-acqua-di-gioia-parfum/",
@@ -1761,7 +1778,7 @@
    "store_url": "https://www.ulta.com/search?query=ARMANI+Acqua+di+Gioia"
   },
   {
-   "id": "Hip2Save:5075361775",
+   "id": "Hip2Save:1311563984",
    "source": "Hip2Save",
    "title": "NEW ULTA Beauty Holiday Gift Sets From $10.80 | Makeup, Skincare, Tools & More!",
    "url": "https://hip2save.com/deals/ulta-gift-sets/",
@@ -1774,7 +1791,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Holiday+Gift"
   },
   {
-   "id": "Hip2Save:6979906343",
+   "id": "Hip2Save:3429106907",
    "source": "Hip2Save",
    "title": "ULTA\u2019s Popular Mini Brands Capsules Are Back & Will Sell Out!",
    "url": "https://hip2save.com/deals/ulta-mini-brands/",
@@ -1787,7 +1804,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+s+Popular+Mini"
   },
   {
-   "id": "Hip2Save:370705150",
+   "id": "Hip2Save:7387450319",
    "source": "Hip2Save",
    "title": "NEW Sephora Favorites Holiday Must-Haves Set Just $59 Shipped\u00a0($179 Value)",
    "url": "https://hip2save.com/deals/sephora-favorites/",
@@ -1800,7 +1817,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Holiday+Must"
   },
   {
-   "id": "Slickdeals:9474355809",
+   "id": "Slickdeals:5094797071",
    "source": "Slickdeals",
    "title": "Costco - Skin1004 Madagascar Centella Soothing Facial Cream, 3.38 fl oz, 2-pack $4.97 in store only YMMV",
    "url": "https://slickdeals.net/f/20150622-costco-skin1004-madagascar-centella-soothing-facial-cream-3-38-fl-oz-2-pack-4-97-in-store-only-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1813,7 +1830,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Skin1004+Madagascar+Centella"
   },
   {
-   "id": "Hip2Save:2709415291",
+   "id": "Hip2Save:6306264755",
    "source": "Hip2Save",
    "title": "Score $44 Worth of ULTA Cosmetics for Just $17.60 + FREE 9-Piece Gift Set",
    "url": "https://hip2save.com/deals/ulta-cosmetics/",
@@ -1830,7 +1847,7 @@
    "store_url": "https://www.ulta.com/search?query=Score+Worth+ULTA+Cosmetics"
   },
   {
-   "id": "Hip2Save:34084321",
+   "id": "Hip2Save:9738154611",
    "source": "Hip2Save",
    "title": "50% Off It\u2019s a 10 Haircare on ULTA.com | Over $130 Worth Just $53 Shipped + FREE Mystery Gift",
    "url": "https://hip2save.com/deals/its-a-10-haircare/",
@@ -1849,7 +1866,7 @@
    "store_url": "https://www.ulta.com/search?query=It+s+Haircare+ULTA"
   },
   {
-   "id": "Slickdeals:1918260136",
+   "id": "Slickdeals:656812454",
    "source": "Slickdeals",
    "title": "Costco: Singer Heavy Duty HD8832 Sewing Machine (Black) for $139.99 (in-store) / $149.99 (online) (expires 10/11/26)",
    "url": "https://slickdeals.net/f/20102544-costco-singer-heavy-duty-hd8832-sewing-machine-black-for-139-99-in-store-149-99-online-expires-10-11-26?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1862,7 +1879,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Singer+Heavy+Duty"
   },
   {
-   "id": "Slickdeals:6155201288",
+   "id": "Slickdeals:6980603432",
    "source": "Slickdeals",
    "title": "Shark SpeedStyle Pro Hair Dryer System Plus Storage Bag $159.99 Free Shipping Costco.com",
    "url": "https://slickdeals.net/f/20097234-shark-speedstyle-pro-hair-dryer-system-plus-storage-bag-159-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1877,7 +1894,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Shark"
   },
   {
-   "id": "Hip2Save:4467068690",
+   "id": "Hip2Save:8532143102",
    "source": "Hip2Save",
    "title": "Up to 40% Off Name-Brand Hair Care at Sephora + Free Same-Day Delivery",
    "url": "https://hip2save.com/deals/sephora-hair-care-sale/",
@@ -1894,7 +1911,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Name+Brand+Hair+Care"
   },
   {
-   "id": "Hip2Save:4068364500",
+   "id": "Hip2Save:6340406084",
    "source": "Hip2Save",
    "title": "BOGO FREE Viral Orebella Perfumes on Ulta.com",
    "url": "https://hip2save.com/deals/orebella-perfumes/",
@@ -1911,7 +1928,7 @@
    "store_url": "https://www.ulta.com/search?query=BOGO+Viral+Orebella+Perfumes"
   },
   {
-   "id": "Hip2Save:8009732795",
+   "id": "Hip2Save:3039218996",
    "source": "Hip2Save",
    "title": "ULTA 21 Days of Beauty Extended | Last Chance for 50% Off Sol de Janeiro, Tarte, MAC & More",
    "url": "https://hip2save.com/deals/ulta-21-days-of-beauty/",
@@ -1934,7 +1951,7 @@
    "store_url": "https://www.ulta.com/search?query=MAC"
   },
   {
-   "id": "Hip2Save:477165005",
+   "id": "Hip2Save:1115676810",
    "source": "Hip2Save",
    "title": "50% Off PHLUR Fragrances on Sephora.com \u2013 Today ONLY",
    "url": "https://hip2save.com/deals/phlur-fragrances/",
@@ -1951,7 +1968,7 @@
    "store_url": "https://www.sephora.com/search?keyword=PHLUR+Fragrances+Sephora+com"
   },
   {
-   "id": "Hip2Save:3169034807",
+   "id": "Hip2Save:3228623918",
    "source": "Hip2Save",
    "title": "50% Off LoveShackFancy Mists + Free Shipping on Sephora.com",
    "url": "https://hip2save.com/deals/love-shack-fancy-fragrance-mist/",
@@ -1968,7 +1985,7 @@
    "store_url": "https://www.sephora.com/search?keyword=LoveShackFancy+Mists+Shipping+Sephora"
   },
   {
-   "id": "Hip2Save:3714537424",
+   "id": "Hip2Save:6105097396",
    "source": "Hip2Save",
    "title": "Score 50% Off Touchland Body & Hair Mists on ULTA.com",
    "url": "https://hip2save.com/deals/touchland-mist/",
@@ -1985,7 +2002,7 @@
    "store_url": "https://www.ulta.com/search?query=Score+Touchland+Body+Hair"
   },
   {
-   "id": "Hip2Save:6542762730",
+   "id": "Hip2Save:3935769792",
    "source": "Hip2Save",
    "title": "Wicked Caboodles Just $14.99 on ULTA.com (Reg. $30)",
    "url": "https://hip2save.com/deals/ulta-wicked-caboodles/",
@@ -1998,7 +2015,7 @@
    "store_url": "https://www.ulta.com/search?query=Wicked+Caboodles+Just+ULTA"
   },
   {
-   "id": "Slickdeals:7516424343",
+   "id": "Slickdeals:1930898687",
    "source": "Slickdeals",
    "title": "Costco - Ulta Beauty - Four $50 eGift Cards + One $40 eGift Card ($240 Total) - $199.99",
    "url": "https://slickdeals.net/f/19936359-costco-ulta-beauty-four-50-egift-cards-one-40-egift-card-240-total-199-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2011,7 +2028,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Ulta+Beauty+Four"
   },
   {
-   "id": "Hip2Save:6542087075",
+   "id": "Hip2Save:418541640",
    "source": "Hip2Save",
    "title": "Ulta Beauty Is Leaving Target, But Target Beauty Studio Is Coming + FREEBIES September 26!",
    "url": "https://hip2save.com/news/target-beauty-studio/",
@@ -2024,7 +2041,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+Is+Leaving"
   },
   {
-   "id": "Slickdeals:7482970158",
+   "id": "Slickdeals:8604859289",
    "source": "Slickdeals",
    "title": "Costco - Get $25 or $60 Costco Shop Card When You Buy Select P&G Items",
    "url": "https://slickdeals.net/f/19919565-costco-get-25-or-60-costco-shop-card-when-you-buy-select-p-g-items?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2037,7 +2054,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Costco+Shop+Card"
   },
   {
-   "id": "Slickdeals:2636419051",
+   "id": "Slickdeals:5907747084",
    "source": "Slickdeals",
    "title": "Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum Set 1.69 oz $14.97 at Costco in store only. YMMV",
    "url": "https://slickdeals.net/f/19846752-torriden-dive-in-low-molecular-hyaluronic-acid-serum-set-1-69-oz-14-97-at-costco-in-store-only-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2050,7 +2067,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Torriden+DIVE+Low+Molecular"
   },
   {
-   "id": "Hip2Save:6058523275",
+   "id": "Hip2Save:9743552180",
    "source": "Hip2Save",
    "title": "$100 Worth of FREE Dunkin\u2019, Domino\u2019s, Sephora & More?!",
    "url": "https://hip2save.com/deals/paze-promo/",
@@ -2063,7 +2080,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Worth+Dunkin+Domino+s"
   },
   {
-   "id": "Slickdeals:4061951638",
+   "id": "Slickdeals:6050288629",
    "source": "Slickdeals",
    "title": "Beauty of jos\u00e9on dynasty cream 3.38 Oz (jumbo) x2, $18.97 at Costco",
    "url": "https://slickdeals.net/f/19824783-beauty-of-jos-on-dynasty-cream-3-38-oz-jumbo-x2-18-97-at-costco?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2080,7 +2097,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Beauty+jos%C3%A9on+dynasty+cream"
   },
   {
-   "id": "Hip2Save:1428922091",
+   "id": "Hip2Save:8368556740",
    "source": "Hip2Save",
    "title": "Tree Hut Lisa Frank Collection Only $8.79 at ULTA (Includes Exclusive Scent!)",
    "url": "https://hip2save.com/deals/tree-hut-lisa-frank/",
@@ -2095,7 +2112,7 @@
    "store_url": "https://www.ulta.com/search?query=Tree+Hut"
   },
   {
-   "id": "Hip2Save:5831018866",
+   "id": "Hip2Save:6577517299",
    "source": "Hip2Save",
    "title": "Up to 50% Off Sephora Lip Favorites + Free Shipping & Samples (Prices from $6 Shipped)",
    "url": "https://hip2save.com/deals/sephora-lip-products/",
@@ -2112,7 +2129,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Lip+Favorites+Shipping"
   },
   {
-   "id": "Hip2Save:7463468993",
+   "id": "Hip2Save:5460485571",
    "source": "Hip2Save",
    "title": "Up to 50% Off ULTA Lipsticks = MAC, Clinique, & More from $8.40",
    "url": "https://hip2save.com/deals/ulta-lipstick-sale/",
@@ -2131,7 +2148,7 @@
    "store_url": "https://www.ulta.com/search?query=Clinique"
   },
   {
-   "id": "Hip2Save:8962237425",
+   "id": "Hip2Save:9380441592",
    "source": "Hip2Save",
    "title": "Grab Bath & Body Works Favorites at ULTA Starting at $7",
    "url": "https://hip2save.com/deals/ulta-bath-body-works/",
@@ -2144,7 +2161,7 @@
    "store_url": "https://www.ulta.com/search?query=Grab+Bath+Body+Works"
   },
   {
-   "id": "Hip2Save:1697308894",
+   "id": "Hip2Save:7446008916",
    "source": "Hip2Save",
    "title": "Sephora\u2019s Sensory-Friendly Quiet Hours Are Rolling Out to Stores",
    "url": "https://hip2save.com/news/sephora-quiet-hours/",
@@ -2157,7 +2174,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+s+Sensory+Friendly"
   },
   {
-   "id": "Hip2Save:2778371924",
+   "id": "Hip2Save:5323911905",
    "source": "Hip2Save",
    "title": "Target Is Replacing Ulta Beauty Shops With a Brand-New Beauty Experience",
    "url": "https://hip2save.com/deals/ulta-beauty-target-stores/",
@@ -2170,7 +2187,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Target+Is+Replacing+Ulta"
   },
   {
-   "id": "Slickdeals:9369594438",
+   "id": "Slickdeals:602159035",
    "source": "Slickdeals",
    "title": "Shark SpeedStyle Pro Hair Dryer System Plus Storage Bag $159.99 Free Shipping Costco.com",
    "url": "https://slickdeals.net/f/19712001-shark-speedstyle-pro-hair-dryer-system-plus-storage-bag-159-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2185,7 +2202,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Shark"
   },
   {
-   "id": "Slickdeals:2753191329",
+   "id": "Slickdeals:3146808295",
    "source": "Slickdeals",
    "title": "PLA Beauty 9-piece Gel Nail Polish Kit with UV/LED Lamp $24.99 free shipping Costco.com",
    "url": "https://slickdeals.net/f/19703526-pla-beauty-9-piece-gel-nail-polish-kit-with-uv-led-lamp-24-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2198,7 +2215,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=PLA+Beauty+piece+Gel"
   },
   {
-   "id": "Slickdeals:1991596421",
+   "id": "Slickdeals:1912741470",
    "source": "Slickdeals",
    "title": "PLA Beauty 7-piece Nail Lacquer Polish Kit $16.99 Free Shipping Costco.com",
    "url": "https://slickdeals.net/f/19703361-pla-beauty-7-piece-nail-lacquer-polish-kit-16-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2211,7 +2228,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=PLA+Beauty+piece+Nail"
   },
   {
-   "id": "Hip2Save:9086686482",
+   "id": "Hip2Save:5819136573",
    "source": "Hip2Save",
    "title": "RARE 45% Off Vacation Sunscreen w/ Stacking Offers on ULTA.com",
    "url": "https://hip2save.com/deals/vacation-body-care/",
@@ -2228,7 +2245,7 @@
    "store_url": "https://www.ulta.com/search?query=RARE+Vacation+Sunscreen+w"
   },
   {
-   "id": "Slickdeals:7887387091",
+   "id": "Slickdeals:2518190736",
    "source": "Slickdeals",
    "title": "Shark SpeedStyle Pro Hair Dryer System Plus Storage Bag $159.99 Free Shipping Costco.com",
    "url": "https://slickdeals.net/f/19674207-shark-speedstyle-pro-hair-dryer-system-plus-storage-bag-159-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2243,7 +2260,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Shark"
   },
   {
-   "id": "Hip2Save:8866609397",
+   "id": "Hip2Save:7885903240",
    "source": "Hip2Save",
    "title": "Up to 75% Off TonyMoly Products on ULTA.com",
    "url": "https://hip2save.com/deals/tonymoly/",
@@ -2260,7 +2277,7 @@
    "store_url": "https://www.ulta.com/search?query=TonyMoly+Products+ULTA+com"
   },
   {
-   "id": "Hip2Save:2977276395",
+   "id": "Hip2Save:9833914631",
    "source": "Hip2Save",
    "title": "Rare Savings on St. Tropez Self-Tanners on Sephora.com \u2013 Get Summer Vacay Ready!",
    "url": "https://hip2save.com/deals/st-tropez-self-tanner/",
@@ -2273,7 +2290,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Rare+Savings+St+Tropez"
   },
   {
-   "id": "Hip2Save:4359135214",
+   "id": "Hip2Save:6024047341",
    "source": "Hip2Save",
    "title": "HOT! Up to 80% Off Bridgerton Perfume on ULTA.com",
    "url": "https://hip2save.com/deals/ulta-bridgerton-perfume/",
@@ -2290,7 +2307,7 @@
    "store_url": "https://www.ulta.com/search?query=HOT+Bridgerton+Perfume+ULTA"
   },
   {
-   "id": "Slickdeals:4594970993",
+   "id": "Slickdeals:2253485316",
    "source": "Slickdeals",
    "title": "Selected Costco Location: Nintendo Switch 2 Power A Bundle: Advantage Wired Controller and Slim Case $9.97",
    "url": "https://slickdeals.net/f/19599009-selected-costco-location-nintendo-switch-2-power-a-bundle-advantage-wired-controller-and-slim-case-9-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2303,7 +2320,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Selected+Costco+Location+Nintendo"
   },
   {
-   "id": "Slickdeals:2508408362",
+   "id": "Slickdeals:2559692799",
    "source": "Slickdeals",
    "title": "Costco Business Center Savings Event start June 15, 2026",
    "url": "https://slickdeals.net/f/19584888-costco-business-center-savings-event-start-june-15-2026?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2316,7 +2333,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Costco+Business+Center+Savings"
   },
   {
-   "id": "Hip2Save:9043066778",
+   "id": "Hip2Save:7011699106",
    "source": "Hip2Save",
    "title": "ELEMIS Fragrance Free Pro-Collagen Cleansing Balm Just $25.99 Shipped (It\u2019s $72 at ULTA)",
    "url": "https://hip2save.com/deals/elemis-cleansing-balm/",
@@ -2331,7 +2348,7 @@
    "store_url": "https://www.ulta.com/search?query=Elemis"
   },
   {
-   "id": "Slickdeals:7078896186",
+   "id": "Slickdeals:4556815869",
    "source": "Slickdeals",
    "title": "Aquaterra Spas Aryana 45-jet, 5-person Rotomolded Spa $3399.99 @Costco",
    "url": "https://slickdeals.net/f/19529943-aquaterra-spas-aryana-45-jet-5-person-rotomolded-spa-3399-99-costco?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2344,7 +2361,7 @@
    "store_url": "https://www.costco.com/CatalogSearch?dept=All&keyword=Aquaterra+Spas+Aryana+jet"
   },
   {
-   "id": "Hip2Save:7148683365",
+   "id": "Hip2Save:7435940628",
    "source": "Hip2Save",
    "title": "Up to 75% Off ColourPop Cosmetics on ULTA.com",
    "url": "https://hip2save.com/deals/colourpop-makeup/",
@@ -2363,7 +2380,7 @@
    "store_url": "https://www.ulta.com/search?query=Colourpop"
   },
   {
-   "id": "Hip2Save:6206067442",
+   "id": "Hip2Save:8473325122",
    "source": "Hip2Save",
    "title": "Sephora Sun Safety Kit Just $39 + FREE Same-Day Delivery",
    "url": "https://hip2save.com/deals/sephora-favorites-sun-safety-kit/",
@@ -2376,7 +2393,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Sun+Safety+Kit"
   },
   {
-   "id": "Hip2Save:2283188498",
+   "id": "Hip2Save:1070412754",
    "source": "Hip2Save",
    "title": "Did You Know You Can Get Your Eyebrows Trimmed for Free at ULTA? Here\u2019s How!",
    "url": "https://hip2save.com/deals/benefit-brow-bar/",
@@ -2389,7 +2406,7 @@
    "store_url": "https://www.ulta.com/search?query=Did+You+Know+You"
   },
   {
-   "id": "Hip2Save:7828617059",
+   "id": "Hip2Save:1010759947",
    "source": "Hip2Save",
    "title": "Discounted Gift Cards on Staples.com | Chipotle, ULTA, Cheesecake Factory, & More",
    "url": "https://hip2save.com/deals/staples-discounted-gift-cards/",
@@ -2402,7 +2419,7 @@
    "store_url": "https://www.ulta.com/search?query=Discounted+Gift+Cards+Staples"
   },
   {
-   "id": "Hip2Save:3056807394",
+   "id": "Hip2Save:968753052",
    "source": "Hip2Save",
    "title": "Last Chance: Up to 50% Off ULTA Spring Haul Sale (NYX, Touchland, & More)",
    "url": "https://hip2save.com/deals/ulta-spring-haul/",
@@ -2423,7 +2440,7 @@
    "store_url": "https://www.ulta.com/search?query=NYX"
   },
   {
-   "id": "Hip2Save:2142035023",
+   "id": "Hip2Save:3797759777",
    "source": "Hip2Save",
    "title": "Have You Heard? MAC Cosmetics Are Now Available at Sephora & Kohl\u2019s!",
    "url": "https://hip2save.com/deals/sephora-mac/",
@@ -2438,7 +2455,7 @@
    "store_url": "https://www.sephora.com/search?keyword=MAC"
   },
   {
-   "id": "Hip2Save:2353505845",
+   "id": "Hip2Save:511429694",
    "source": "Hip2Save",
    "title": "FREE Shipping on Any ULTA Order | Hot Buys on Sweet & Shimmer, Sol de Janeiro & More",
    "url": "https://hip2save.com/deals/ulta-free-shipping/",
@@ -2453,7 +2470,7 @@
    "store_url": "https://www.ulta.com/search?query=Sol+De+Janeiro"
   },
   {
-   "id": "Hip2Save:771297545",
+   "id": "Hip2Save:500210613",
    "source": "Hip2Save",
    "title": "50% Off Sephora Sale | Clinique, tarte, Lancome & More from $9",
    "url": "https://hip2save.com/deals/sephora-sale/",
@@ -2476,7 +2493,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Clinique"
   },
   {
-   "id": "Hip2Save:4052675449",
+   "id": "Hip2Save:419833366",
    "source": "Hip2Save",
    "title": "NEW Soda-Inspired Cocokind Olipop Lip Balm at ULTA",
    "url": "https://hip2save.com/deals/cocokind-lip-balm/",
@@ -2489,7 +2506,7 @@
    "store_url": "https://www.ulta.com/search?query=Soda+Inspired+Cocokind+Olipop"
   },
   {
-   "id": "Hip2Save:4938911001",
+   "id": "Hip2Save:9183468390",
    "source": "Hip2Save",
    "title": "Buy 3, Get 1 Free Sephora Collection Face Masks on Kohls.com",
    "url": "https://hip2save.com/deals/sephora-face-masks/",
@@ -2502,7 +2519,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Collection+Face+Masks"
   },
   {
-   "id": "Hip2Save:9778863909",
+   "id": "Hip2Save:7648029189",
    "source": "Hip2Save",
    "title": "OPI Nail Polish Only $2 Each on ULTA.com (Reg. $12)",
    "url": "https://hip2save.com/deals/opi-nail-polish/",
@@ -2517,7 +2534,7 @@
    "store_url": "https://www.ulta.com/search?query=OPI"
   },
   {
-   "id": "Hip2Save:6133347328",
+   "id": "Hip2Save:8635821400",
    "source": "Hip2Save",
    "title": "Last Chance to Score Over 30% Off Le Monde Gourmand Perfumes on ULTA.com",
    "url": "https://hip2save.com/deals/le-monde-gourmand-fragrance/",
@@ -2534,7 +2551,7 @@
    "store_url": "https://www.ulta.com/search?query=Last+Chance+Score+Over"
   },
   {
-   "id": "Hip2Save:1056680816",
+   "id": "Hip2Save:427998396",
    "source": "Hip2Save",
    "title": "Poppy & Pout Lip Balm Just $4.97 on ULTA.com (Reg. $10)",
    "url": "https://hip2save.com/deals/poppy-pout-lip-balm/",
@@ -2547,7 +2564,7 @@
    "store_url": "https://www.ulta.com/search?query=Poppy+Pout+Lip+Balm"
   },
   {
-   "id": "Hip2Save:2071191608",
+   "id": "Hip2Save:4641899239",
    "source": "Hip2Save",
    "title": "ULTA Beauty Stocking Stuffers Just 77\u00a2 Each (Reg. $5) | Perfect for Gift Bags & Party Favors",
    "url": "https://hip2save.com/deals/ulta-beauty-stocking-stuffers/",
@@ -2560,7 +2577,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Stocking+Stuffers"
   },
   {
-   "id": "Hip2Save:8568693866",
+   "id": "Hip2Save:5125266488",
    "source": "Hip2Save",
    "title": "Price Drop! Target Exclusive ULTA Beauty Advent Calendar Just $27 (Valued at $139)",
    "url": "https://hip2save.com/deals/target-ulta-beauty-advent-calendar/",
@@ -2573,7 +2590,7 @@
    "store_url": "https://www.target.com/s?searchTerm=Price+Drop+Target+Exclusive"
   },
   {
-   "id": "Hip2Save:1184757795",
+   "id": "Hip2Save:8231459122",
    "source": "Hip2Save",
    "title": "Up to 50% Off Ulta Big Holiday Sale | Makeup, Skincare + More!",
    "url": "https://hip2save.com/deals/ulta-big-holiday-sale/",
@@ -2592,7 +2609,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Big+Holiday+Makeup"
   },
   {
-   "id": "Hip2Save:6564818455",
+   "id": "Hip2Save:7837894819",
    "source": "Hip2Save",
    "title": "Stocking Stuffer Alert: 60% Off Fenty Beauty at Sephora at Kohl\u2019s!",
    "url": "https://hip2save.com/deals/fenty-beauty-cosmetics/",
@@ -2611,7 +2628,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Fenty"
   },
   {
-   "id": "Hip2Save:678682959",
+   "id": "Hip2Save:1269414798",
    "source": "Hip2Save",
    "title": "New Tree Hut x Peanuts Collab at Ulta | Scoop Up Scrubs, Shave Oil & More",
    "url": "https://hip2save.com/deals/tree-hut-peanuts/",
@@ -2626,7 +2643,7 @@
    "store_url": "https://www.ulta.com/search?query=Tree+Hut"
   },
   {
-   "id": "Hip2Save:5409979455",
+   "id": "Hip2Save:4788340218",
    "source": "Hip2Save",
    "title": "NEW ULTA Beauty Pi\u00f1ata w/ 10 Surprises Only $18",
    "url": "https://hip2save.com/deals/ulta-beauty-pinata/",
@@ -2639,7 +2656,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Pi%C3%B1ata+w"
   },
   {
-   "id": "Hip2Save:5240218031",
+   "id": "Hip2Save:2367605038",
    "source": "Hip2Save",
    "title": "Save on New Squishmallows Fragrance at ULTA & Score a FREE Plush!",
    "url": "https://hip2save.com/deals/squishmallows-fragrance/",
@@ -2652,7 +2669,7 @@
    "store_url": "https://www.ulta.com/search?query=Save+Squishmallows+Fragrance+ULTA"
   },
   {
-   "id": "Hip2Save:3163282739",
+   "id": "Hip2Save:8683859183",
    "source": "Hip2Save",
    "title": "*HOT* Sephora SPF 30 Daily Mineral Sunscreen Only $5",
    "url": "https://hip2save.com/deals/sephora-sunscreen/",
@@ -2665,7 +2682,7 @@
    "store_url": "https://www.sephora.com/search?keyword=HOT+Sephora+SPF+Daily"
   },
   {
-   "id": "Hip2Save:8328991530",
+   "id": "Hip2Save:5123971524",
    "source": "Hip2Save",
    "title": "Buy 2 ULTA Lip Stains for $9 Each & Score a FREE 9-Piece Gift Set!",
    "url": "https://hip2save.com/deals/ulta-beauty-lip-stain/",
@@ -2682,7 +2699,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Lip+Stains+Each"
   },
   {
-   "id": "Hip2Save:4610185285",
+   "id": "Hip2Save:7362360255",
    "source": "Hip2Save",
    "title": "Kopari Shimmer Sunscreen Only $21 on ULTA.com (Reg. $42)",
    "url": "https://hip2save.com/deals/kopari-beauty/",
@@ -2695,7 +2712,7 @@
    "store_url": "https://www.ulta.com/search?query=Kopari+Shimmer+Sunscreen+ULTA"
   },
   {
-   "id": "Hip2Save:1376781259",
+   "id": "Hip2Save:9918986491",
    "source": "Hip2Save",
    "title": "75% Off Billy Jealousy Grooming on Amazon & Ulta | Pomade Only $4.50 Shipped (Reg. $18)",
    "url": "https://hip2save.com/deals/billy-jealousy-grooming-products/",
@@ -2712,7 +2729,7 @@
    "store_url": "https://www.amazon.com/s?k=Billy+Jealousy+Grooming+Amazon"
   },
   {
-   "id": "Hip2Save:9573475207",
+   "id": "Hip2Save:2455210716",
    "source": "Hip2Save",
    "title": "Over 50% Off Morphe Makeup on ULTA.com",
    "url": "https://hip2save.com/deals/morphe-makeup/",
@@ -2731,7 +2748,7 @@
    "store_url": "https://www.ulta.com/search?query=Morphe"
   },
   {
-   "id": "Hip2Save:621160976",
+   "id": "Hip2Save:552015784",
    "source": "Hip2Save",
    "title": "Truly Beauty Body Polishes & Serum from $6 on Ulta.com (Regularly $33)",
    "url": "https://hip2save.com/deals/truly-beauty/",
@@ -2746,7 +2763,7 @@
    "store_url": "https://www.ulta.com/search?query=Truly"
   },
   {
-   "id": "Hip2Save:144305665",
+   "id": "Hip2Save:867908328",
    "source": "Hip2Save",
    "title": "ULTA National Lash Day Sale | Up to 50% Off Essence, It Cosmetics, Lancome & More",
    "url": "https://hip2save.com/deals/ulta-national-lash-day-sale/",
@@ -2769,7 +2786,7 @@
    "store_url": "https://www.ulta.com/search?query=Essence"
   },
   {
-   "id": "Hip2Save:5079568581",
+   "id": "Hip2Save:4642714246",
    "source": "Hip2Save",
    "title": "Up to 50% Off Sephora National Lash Day Sale + Free Shipping & Samples",
    "url": "https://hip2save.com/deals/sephora-national-lash-day-sale/",
@@ -2788,7 +2805,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+National+Lash+Day"
   },
   {
-   "id": "Hip2Save:9929013059",
+   "id": "Hip2Save:6662502054",
    "source": "Hip2Save",
    "title": "Versace Bright Crystal Perfume Just $32.78 Shipped on Amazon (You\u2019d Pay $92 at ULTA!)",
    "url": "https://hip2save.com/deals/versace-perfume/",
@@ -2801,7 +2818,7 @@
    "store_url": "https://www.amazon.com/s?k=Versace+Bright+Crystal+Perfume"
   },
   {
-   "id": "Hip2Save:7837062700",
+   "id": "Hip2Save:7599164009",
    "source": "Hip2Save",
    "title": "50% Off Sephora Skin Care + Free Shipping | Peter Thomas Roth Products from $19 Shipped!",
    "url": "https://hip2save.com/deals/sephora-skin-care/",
@@ -2818,7 +2835,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Skin+Care+Shipping"
   },
   {
-   "id": "Hip2Save:9630611571",
+   "id": "Hip2Save:8850323976",
    "source": "Hip2Save",
    "title": "Up to 55% Off Wicked Beauty at Ulta | Nail Polish, Makeup Bags, & More!",
    "url": "https://hip2save.com/deals/ulta-wicked/",
@@ -2835,7 +2852,7 @@
    "store_url": "https://www.ulta.com/search?query=Wicked+Beauty+Ulta+Nail"
   },
   {
-   "id": "Hip2Save:3616067248",
+   "id": "Hip2Save:173577887",
    "source": "Hip2Save",
    "title": "Same Day Delivery Gifts from Walmart, Sephora, Target, Walgreens, & Sam\u2019s Club",
    "url": "https://hip2save.com/deals/same-day-delivery-gifts/",
@@ -2848,7 +2865,7 @@
    "store_url": "https://www.walmart.com/search?q=Same+Day+Delivery+Gifts"
   },
   {
-   "id": "Hip2Save:3766801727",
+   "id": "Hip2Save:356170279",
    "source": "Hip2Save",
    "title": "Score 6 Essence Beauty Products for ONLY $17.57 w/ Stackable Ulta Promos (Under $3 Each)",
    "url": "https://hip2save.com/deals/essence-beauty/",
@@ -2863,7 +2880,7 @@
    "store_url": "https://www.ulta.com/search?query=Essence"
   },
   {
-   "id": "Hip2Save:154198336",
+   "id": "Hip2Save:7595633286",
    "source": "Hip2Save",
    "title": "50% Off NYX x Home Alone Collab at Ulta | Cheap Stocking Stuffers!",
    "url": "https://hip2save.com/deals/nyx-home-alone/",
@@ -2882,7 +2899,7 @@
    "store_url": "https://www.ulta.com/search?query=NYX"
   },
   {
-   "id": "Hip2Save:3382947354",
+   "id": "Hip2Save:4093172348",
    "source": "Hip2Save",
    "title": "ULTA National Brow Day Deals | Up to 50% off Tarte, Urban Decay, It Cosmetics & More",
    "url": "https://hip2save.com/deals/ulta-brow-day/",
@@ -2903,7 +2920,7 @@
    "store_url": "https://www.ulta.com/search?query=It+Cosmetics"
   },
   {
-   "id": "Hip2Save:8823486044",
+   "id": "Hip2Save:8286503114",
    "source": "Hip2Save",
    "title": "Buy 1, Get 1 40% Off ULTA Skincare | I Dew Care, La Roche-Posay & More!",
    "url": "https://hip2save.com/deals/ulta-skincare/",
@@ -2922,7 +2939,7 @@
    "store_url": "https://www.ulta.com/search?query=La+Roche-Posay"
   },
   {
-   "id": "Hip2Save:9119614085",
+   "id": "Hip2Save:2062902113",
    "source": "Hip2Save",
    "title": "Peach & Lily Retinal For All Renewing Serum Just $27.50 on ULTA.com (Reg. $55)",
    "url": "https://hip2save.com/deals/peach-lily-serum/",
@@ -2937,7 +2954,7 @@
    "store_url": "https://www.ulta.com/search?query=Peach+%26+Lily"
   },
   {
-   "id": "Hip2Save:9586073264",
+   "id": "Hip2Save:9741925956",
    "source": "Hip2Save",
    "title": "Sephora Color Shifter Mini Eyeshadow Palette Only $5 on Kohls.com",
    "url": "https://hip2save.com/deals/sephora-eyeshadow-palette/",
@@ -2950,7 +2967,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Color+Shifter+Mini"
   },
   {
-   "id": "Hip2Save:7888617134",
+   "id": "Hip2Save:3431955272",
    "source": "Hip2Save",
    "title": "THREE Nailtopia Disney 100 Nail Polishes Only $11.50 on Ulta.com (Reg. $30)",
    "url": "https://hip2save.com/deals/nailtopia-nail-polish/",
@@ -2965,7 +2982,7 @@
    "store_url": "https://www.ulta.com/search?query=OPI"
   },
   {
-   "id": "Hip2Save:7492577715",
+   "id": "Hip2Save:3074273210",
    "source": "Hip2Save",
    "title": "Free Blume Skincare Acne Patches After Rebate at ULTA",
    "url": "https://hip2save.com/deals/blume-skincare/",
@@ -2978,7 +2995,7 @@
    "store_url": "https://www.ulta.com/search?query=Blume+Skincare+Acne+Patches"
   },
   {
-   "id": "Hip2Save:5068112922",
+   "id": "Hip2Save:4631514158",
    "source": "Hip2Save",
    "title": "WOW! Bed Head Curling Wand Only $8.25 on ULTA.com (Reg. $33) | Creates Easy Waves!",
    "url": "https://hip2save.com/deals/bed-head-curling-wand/",
@@ -2991,7 +3008,7 @@
    "store_url": "https://www.ulta.com/search?query=WOW+Bed+Head+Curling"
   },
   {
-   "id": "Hip2Save:5399765936",
+   "id": "Hip2Save:8565464700",
    "source": "Hip2Save",
    "title": "50% Off Carol\u2019s Daughter Goddess Strength Hair Care on ULTA.com | Shampoo, Conditioner, & More",
    "url": "https://hip2save.com/deals/carols-daughter-shampoo-conditioner/",
@@ -3008,7 +3025,7 @@
    "store_url": "https://www.ulta.com/search?query=Carol+s+Daughter+Goddess"
   },
   {
-   "id": "Hip2Save:2648947565",
+   "id": "Hip2Save:4817966193",
    "source": "Hip2Save",
    "title": "50% Off IT Cosmetics Makeup Brushes on ULTA.com",
    "url": "https://hip2save.com/deals/it-cosmetics-makeup-brushes/",
@@ -3027,7 +3044,7 @@
    "store_url": "https://www.ulta.com/search?query=It+Cosmetics"
   },
   {
-   "id": "Hip2Save:1630751970",
+   "id": "Hip2Save:4459885101",
    "source": "Hip2Save",
    "title": "IT Cosmetics Bye Bye Lines Serum 2-Pack from $20.98 Shipped (They\u2019re $35 Each at ULTA!)",
    "url": "https://hip2save.com/deals/it-cosmetics-qvc/",
@@ -3042,7 +3059,7 @@
    "store_url": "https://www.ulta.com/search?query=It+Cosmetics"
   },
   {
-   "id": "Hip2Save:8847675284",
+   "id": "Hip2Save:8411314467",
    "source": "Hip2Save",
    "title": "FREE Sephora Birthday Gift | Choose from 4 Beauty Bundles!",
    "url": "https://hip2save.com/deals/sephora-birthday-gift/",
@@ -3059,7 +3076,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Birthday+Gift+Choose"
   },
   {
-   "id": "Hip2Save:4609918619",
+   "id": "Hip2Save:5371942590",
    "source": "Hip2Save",
    "title": "Urban Decay x Smiley Naked Mini Eyeshadow Palette Just $8.25 on ULTA.com (Regularly $33)",
    "url": "https://hip2save.com/deals/urban-decay-eyeshadow-palettes/",
@@ -3074,7 +3091,7 @@
    "store_url": "https://www.ulta.com/search?query=Urban+Decay"
   },
   {
-   "id": "Hip2Save:3094906077",
+   "id": "Hip2Save:3595837447",
    "source": "Hip2Save",
    "title": "ULTA Beauty Clean Ingredient Sampler Kit Only $19 (Regularly $40) \u2013 Including Monday Hair Care!",
    "url": "https://hip2save.com/deals/ulta-beauty-sampler-kit/",
@@ -3087,7 +3104,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Clean+Ingredient"
   },
   {
-   "id": "Hip2Save:1345076058",
+   "id": "Hip2Save:4238495498",
    "source": "Hip2Save",
    "title": "*HOT* ULTA $12 Mascara Sale | Benefit, Lanc\u00f4me, Too Faced & More!",
    "url": "https://hip2save.com/deals/mascara-sale/",
@@ -3108,7 +3125,7 @@
    "store_url": "https://www.ulta.com/search?query=Benefit"
   },
   {
-   "id": "Hip2Save:8863685533",
+   "id": "Hip2Save:6983089663",
    "source": "Hip2Save",
    "title": "Get Ready for the Next ULTA Gorgeous Hair Event in May 2024",
    "url": "https://hip2save.com/deals/ulta-hair-event/",
@@ -3125,7 +3142,7 @@
    "store_url": "https://www.ulta.com/search?query=Ready+Next+ULTA+Gorgeous"
   },
   {
-   "id": "Hip2Save:7532700357",
+   "id": "Hip2Save:2688129759",
    "source": "Hip2Save",
    "title": "Urban Decay Wild Greens Eyeshadow Palette Only $19.47 on Sephora.com (Regularly $44)",
    "url": "https://hip2save.com/deals/urban-decay-wild-greens/",
@@ -3140,7 +3157,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Urban+Decay"
   },
   {
-   "id": "Hip2Save:3772567615",
+   "id": "Hip2Save:2233902238",
    "source": "Hip2Save",
    "title": "Buy Two, Get One FREE Dashing Divas Nail Strips on ULTA.com | Tons of Cute Styles Available",
    "url": "https://hip2save.com/deals/dashing-divas-nails/",
@@ -3153,7 +3170,7 @@
    "store_url": "https://www.ulta.com/search?query=Two+Dashing+Divas+Nail"
   },
   {
-   "id": "Hip2Save:8645012354",
+   "id": "Hip2Save:5683787876",
    "source": "Hip2Save",
    "title": "Baby Foot Exfoliant Peel $16.50 on ULTA.com (Regularly $25)",
    "url": "https://hip2save.com/deals/baby-foot-exfoliant-peel/",
@@ -3166,7 +3183,7 @@
    "store_url": "https://www.ulta.com/search?query=Baby+Foot+Exfoliant+Peel"
   },
   {
-   "id": "Hip2Save:1321777888",
+   "id": "Hip2Save:3554243392",
    "source": "Hip2Save",
    "title": "50% Off Nudestix by Ulta Beauty Products at Target",
    "url": "https://hip2save.com/deals/nudestix/",
@@ -3183,7 +3200,7 @@
    "store_url": "https://www.ulta.com/search?query=Nudestix+by+Ulta+Beauty"
   },
   {
-   "id": "Hip2Save:4814897450",
+   "id": "Hip2Save:402886432",
    "source": "Hip2Save",
    "title": "40% Off Dry Shampoo on Ulta.com | Batiste, Eva NYC & More",
    "url": "https://hip2save.com/deals/ulta-dry-shampoo/",
@@ -3202,7 +3219,7 @@
    "store_url": "https://www.ulta.com/search?query=Batiste"
   },
   {
-   "id": "Hip2Save:3238009351",
+   "id": "Hip2Save:3766612502",
    "source": "Hip2Save",
    "title": "Up to 65% Off Sephora Collection Makeup Brushes & Tools on Kohls.com",
    "url": "https://hip2save.com/deals/sephora-collection-makeup-tools/",
@@ -3219,7 +3236,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Collection+Makeup+Brushes"
   },
   {
-   "id": "Hip2Save:5763278612",
+   "id": "Hip2Save:5042638858",
    "source": "Hip2Save",
    "title": "Sephora Favorites Holiday Sets from $25.60 at Kohl\u2019s (Over $70 Value!)",
    "url": "https://hip2save.com/deals/kohls-sephora-favorites/",
@@ -3232,7 +3249,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Holiday+Sets"
   },
   {
-   "id": "Hip2Save:3685795093",
+   "id": "Hip2Save:3447887881",
    "source": "Hip2Save",
    "title": "Sephora Makeup Palette w/ 60 Eyeshadows, 16 Lip Colors, & More JUST $21 on Kohls.com (Regularly $36)",
    "url": "https://hip2save.com/deals/sephora-palette/",
@@ -3245,7 +3262,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Makeup+Palette+w"
   },
   {
-   "id": "Hip2Save:8687153674",
+   "id": "Hip2Save:6061177936",
    "source": "Hip2Save",
    "title": "*HOT* ULTA Caboodles ONLY $12.99 | Over $133 Worth of Cosmetics",
    "url": "https://hip2save.com/deals/ulta-caboodles/",
@@ -3258,7 +3275,7 @@
    "store_url": "https://www.ulta.com/search?query=HOT+ULTA+Caboodles+Over"
   },
   {
-   "id": "Hip2Save:629100994",
+   "id": "Hip2Save:408764131",
    "source": "Hip2Save",
    "title": "My New Favorite Sephora Eyeshadow Palette + More Kohl\u2019s Holiday Makeup Buys!",
    "url": "https://hip2save.com/deals/kohls-holiday-makeup/",
@@ -3271,7 +3288,7 @@
    "store_url": "https://www.sephora.com/search?keyword=My+Favorite+Sephora+Eyeshadow"
   },
   {
-   "id": "Hip2Save:5238034967",
+   "id": "Hip2Save:6403079984",
    "source": "Hip2Save",
    "title": "Sephora Return Policy 101 | Everything to Know About Returning Sephora Purchases",
    "url": "https://hip2save.com/tips/sephora-return-policy/",
@@ -3284,7 +3301,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Return+Policy+Everything"
   },
   {
-   "id": "Hip2Save:2062144271",
+   "id": "Hip2Save:7502314549",
    "source": "Hip2Save",
    "title": "Sephora Favorites 5-Piece Mini Mascara Set w/ Full-Sized Mascara Voucher Only $29 Shipped",
    "url": "https://hip2save.com/tips/sephora-favorites/",
@@ -3297,7 +3314,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Piece+Mini"
   },
   {
-   "id": "Hip2Save:778967700",
+   "id": "Hip2Save:6319081209",
    "source": "Hip2Save",
    "title": "**Stay Prepared for ULTA\u2019s 21 Days of Beauty!",
    "url": "https://hip2save.com/tips/ulta-21-days-of-beauty/",
@@ -3314,7 +3331,7 @@
    "store_url": "https://www.ulta.com/search?query=Stay+Prepared+ULTA+s"
   },
   {
-   "id": "Hip2Save:1416961010",
+   "id": "Hip2Save:6151859766",
    "source": "Hip2Save",
    "title": "Score 50% Off MAC Cosmetics x Stranger Things on ULTA.com | Eyeshadow Palettes, Lipglass & More",
    "url": "https://hip2save.com/deals/mac-cosmetics-stranger-things/",
@@ -3333,7 +3350,7 @@
    "store_url": "https://www.ulta.com/search?query=MAC"
   },
   {
-   "id": "Hip2Save:6125419861",
+   "id": "Hip2Save:8786516701",
    "source": "Hip2Save",
    "title": "Ulta Beauty x Steffi Lynn Makeup Sets from $12.50 (Regularly $16) + Free Tote Bag w/ Purchase",
    "url": "https://hip2save.com/deals/ulta-beauty-steffi-lynn/",
@@ -3350,7 +3367,7 @@
    "store_url": "https://www.ulta.com/search?query=Ulta+Beauty+x+Steffi"
   },
   {
-   "id": "Hip2Save:8812577342",
+   "id": "Hip2Save:9707891261",
    "source": "Hip2Save",
    "title": "Free 10-Piece Gift Set w/ $19.50 ULTA Beauty Purchase | Great Easter Basket Fillers for Teens",
    "url": "https://hip2save.com/deals/ulta-beauty-gift-sets/",
@@ -3367,7 +3384,7 @@
    "store_url": "https://www.ulta.com/search?query=Piece+Gift+Set+w"
   },
   {
-   "id": "Hip2Save:2352377669",
+   "id": "Hip2Save:878782411",
    "source": "Hip2Save",
    "title": "Morphe Mickey & Friends Palette Only $12.50 on ULTA.com (Regularly $32)",
    "url": "https://hip2save.com/deals/morphe-eyeshadow-palettes-ulta/",
@@ -3382,7 +3399,7 @@
    "store_url": "https://www.ulta.com/search?query=Morphe"
   },
   {
-   "id": "Hip2Save:5930343240",
+   "id": "Hip2Save:2732565737",
    "source": "Hip2Save",
    "title": "50% Off IT Cosmetics Skincare & Gift Sets on ULTA.com",
    "url": "https://hip2save.com/deals/it-cosmetics-ulta/",
@@ -3401,7 +3418,7 @@
    "store_url": "https://www.ulta.com/search?query=It+Cosmetics"
   },
   {
-   "id": "Hip2Save:1729456901",
+   "id": "Hip2Save:4810877629",
    "source": "Hip2Save",
    "title": "Buy 1, Get 1 Free Disney Pixar Makeup & Body Care on ULTA.com = Eyeshadow Palettes Just $8 Each",
    "url": "https://hip2save.com/deals/disney-pixar-makeup-body-care-ulta/",
@@ -3414,7 +3431,7 @@
    "store_url": "https://www.ulta.com/search?query=Disney+Pixar+Makeup+Body"
   },
   {
-   "id": "Hip2Save:6028627980",
+   "id": "Hip2Save:2667759599",
    "source": "Hip2Save",
    "title": "15% Off Ulta Salon Services for New Customers + Free Healthy Hair Kit w/ Any Olaplex Service ($16 Value)",
    "url": "https://hip2save.com/deals/ulta-beauty-salon-blowout/",
@@ -3433,7 +3450,7 @@
    "store_url": "https://www.ulta.com/search?query=Olaplex"
   },
   {
-   "id": "Hip2Save:4772750015",
+   "id": "Hip2Save:4414013909",
    "source": "Hip2Save",
    "title": "Amop\u00e9 Pedi Perfect Pro AND Pedi Perfect Advanced Only $16 for Both on ULTA.com",
    "url": "https://hip2save.com/deals/amope-pedi-perfect-pro/",
@@ -3446,7 +3463,7 @@
    "store_url": "https://www.ulta.com/search?query=Amop%C3%A9+Pedi+Perfect+Pro"
   },
   {
-   "id": "Hip2Save:9609585164",
+   "id": "Hip2Save:5437846007",
    "source": "Hip2Save",
    "title": "Morphe Mickey & Friends Eyeshadow Palette Only $15.70 on ULTA.com (Regularly $32)",
    "url": "https://hip2save.com/deals/morphe-mickey-friends-palette-ulta/",
@@ -3461,7 +3478,7 @@
    "store_url": "https://www.ulta.com/search?query=Morphe"
   },
   {
-   "id": "Hip2Save:2623558757",
+   "id": "Hip2Save:5707000664",
    "source": "Hip2Save",
    "title": "$50 Happy Treats Gift Card Only $42.50 Shipped on Amazon | Use at ULTA, Regal, Yankee Candle & More",
    "url": "https://hip2save.com/deals/happy-gift-card-amazon/",
@@ -3474,7 +3491,7 @@
    "store_url": "https://www.amazon.com/s?k=Happy+Treats+Gift+Card"
   },
   {
-   "id": "Hip2Save:6196639550",
+   "id": "Hip2Save:1672383171",
    "source": "Hip2Save",
    "title": "Wet n Wild Saved by the Bell Collection Just $22.40 on ULTA.com (Regularly $70)",
    "url": "https://hip2save.com/deals/wet-n-wild-saved-by-the-bell-collection/",
@@ -3489,7 +3506,7 @@
    "store_url": "https://www.ulta.com/search?query=Wet+N+Wild"
   },
   {
-   "id": "Hip2Save:2884838638",
+   "id": "Hip2Save:3886194795",
    "source": "Hip2Save",
    "title": "Tarte Tartelette 12-Shade Eyeshadow Palettes as Low as $17 Each on Ulta.com (Regularly $40)",
    "url": "https://hip2save.com/deals/tarte-tartlette-eyeshadow-palettes/",
@@ -3504,7 +3521,7 @@
    "store_url": "https://www.ulta.com/search?query=Tarte"
   },
   {
-   "id": "Hip2Save:4917165816",
+   "id": "Hip2Save:1810486218",
    "source": "Hip2Save",
    "title": "50% Off ULTA Beauty Lipstick Library | Pay as Low as $7 Each (Regularly $16)",
    "url": "https://hip2save.com/deals/ulta-beauty-lipstick-library/",
@@ -3521,7 +3538,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Beauty+Lipstick+Library"
   },
   {
-   "id": "Hip2Save:2907729642",
+   "id": "Hip2Save:74062921",
    "source": "Hip2Save",
    "title": "**ULTA Cyber Monday Sale Starts at 7pm CST | $10 Off $50 Purchase + Up to 50% Off Holiday Gift Sets",
    "url": "https://hip2save.com/tips/ulta-cyber-monday/",
@@ -3542,7 +3559,7 @@
    "store_url": "https://www.ulta.com/search?query=ULTA+Cyber+Monday+Starts"
   },
   {
-   "id": "Hip2Save:7171979709",
+   "id": "Hip2Save:7858379404",
    "source": "Hip2Save",
    "title": "Sephora Black Friday Deals Live Now | 50% Off Urban Decay, Too Faced, Clinique, Benefit & More + Free Shipping",
    "url": "https://hip2save.com/deals/sephora-black-friday/",
@@ -3564,7 +3581,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Benefit"
   },
   {
-   "id": "Hip2Save:5558819297",
+   "id": "Hip2Save:5724190437",
    "source": "Hip2Save",
    "title": "** Sephora Collection Holiday Vibes Lip Color Set Only $10 Shipped ($36 Value)",
    "url": "https://hip2save.com/deals/sephora-collection-holiday-vibes-set/",
@@ -3577,7 +3594,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Collection+Holiday+Vibes"
   },
   {
-   "id": "Hip2Save:3609845034",
+   "id": "Hip2Save:8217163825",
    "source": "Hip2Save",
    "title": "**Essence Mascaras as Low as $2.79 Each on ULTA.com | Awesome Easter Basket Filler for Teens",
    "url": "https://hip2save.com/deals/essence-mascara-ulta/",
@@ -3592,7 +3609,7 @@
    "store_url": "https://www.ulta.com/search?query=Essence"
   },
   {
-   "id": "Hip2Save:4699500175",
+   "id": "Hip2Save:4274287915",
    "source": "Hip2Save",
    "title": "Lipsticks from $10 on ULTA.com (Regularly $20) | bareMinerals, Tarte, Smashbox & More",
    "url": "https://hip2save.com/deals/bareminerals-lipsticks-ulta-beauty/",
@@ -3608,7 +3625,7 @@
    "store_url": "https://www.ulta.com/search?query=Bare+Minerals"
   },
   {
-   "id": "Hip2Save:9136943684",
+   "id": "Hip2Save:9901208345",
    "source": "Hip2Save",
    "title": "Urban Decay Naked Petite Heat Palette Only $14.50 Shipped on Sephora.com (Regularly $29)",
    "url": "https://hip2save.com/2021/05/25/urban-decay-naked-petite-heat-palette-only-14-50-shipped-on-sephora-com-regularly-29/",
@@ -3623,7 +3640,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Urban+Decay"
   },
   {
-   "id": "Hip2Save:8938220959",
+   "id": "Hip2Save:1062590867",
    "source": "Hip2Save",
    "title": "**Sephora Favorites 15-Piece Sun Safety Kit Only $39 Shipped ($185 Value)",
    "url": "https://hip2save.com/tips/sephora-sun-safety-kit/",
@@ -3636,7 +3653,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Piece+Sun"
   },
   {
-   "id": "Hip2Save:6510002579",
+   "id": "Hip2Save:3508200720",
    "source": "Hip2Save",
    "title": "** Too Faced Christmas In The City Makeup Set Just $33 Shipped ($287 Value) + More Sephora Deals",
    "url": "https://hip2save.com/deals/too-faced-christmas-in-the-city-makeup-set/",
@@ -3651,7 +3668,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Too+Faced"
   },
   {
-   "id": "Hip2Save:5039885901",
+   "id": "Hip2Save:3399415201",
    "source": "Hip2Save",
    "title": "** Sephora Collection Lipsticks Just $4.50 Shipped (Over 50 Shades!)",
    "url": "https://hip2save.com/deals/sephora-collection-lipstick/",
@@ -3664,7 +3681,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Collection+Lipsticks+Just"
   },
   {
-   "id": "Hip2Save:3145121281",
+   "id": "Hip2Save:5946396277",
    "source": "Hip2Save",
    "title": "Beauty Items from $2 on Sephora.com + Free Shipping | Urban Decay, Too Faced & More",
    "url": "https://hip2save.com/2020/11/26/beauty-items-from-2-on-sephora-com-free-shipping-urban-decay-too-faced-more/",
@@ -3680,7 +3697,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Too+Faced"
   },
   {
-   "id": "Hip2Save:1333062714",
+   "id": "Hip2Save:5388374849",
    "source": "Hip2Save",
    "title": "50% Off The Original Makeup Eraser, Lanc\u00f4me Mascara & More + Free Shipping on Sephora.com",
    "url": "https://hip2save.com/2020/09/04/50-off-the-original-makeup-eraser-lancome-mascara-more-free-shipping-on-sephora-com/",
@@ -3699,7 +3716,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Lancome"
   },
   {
-   "id": "Hip2Save:6702705503",
+   "id": "Hip2Save:7047370135",
    "source": "Hip2Save",
    "title": "Sephora Favorites Sun Safety Kit AND Fragrance Sample Kit Just $39 Shipped (Over $178 Value!)",
    "url": "https://hip2save.com/2020/04/07/sephora-favorites-sun-safety-kit-and-fragrance-sample-kit-just-39-shipped-over-178-value/",
@@ -3712,7 +3729,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Favorites+Sun+Safety"
   },
   {
-   "id": "Hip2Save:3569692109",
+   "id": "Hip2Save:7771033771",
    "source": "Hip2Save",
    "title": "Museum of Ice Cream Eyeshadow Palette Just $9 Shipped on Sephora (Regularly $42)",
    "url": "https://hip2save.com/2020/03/24/museum-of-ice-cream-eyeshadow-palette-just-9-shipped-on-sephora-regularly-42/",
@@ -3725,7 +3742,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Museum+Ice+Cream+Eyeshadow"
   },
   {
-   "id": "Hip2Save:8095799864",
+   "id": "Hip2Save:7772765556",
    "source": "Hip2Save",
    "title": "50% Off Benefit Cosmetics Hoola Bronzer & Clinique Cleansing Balm at Sephora",
    "url": "https://hip2save.com/2019/11/30/50-off-benefit-cosmetics-hoola-bronzer-clinique-cleansing-balm-at-sephora/",
@@ -3746,7 +3763,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Benefit"
   },
   {
-   "id": "Hip2Save:2642584203",
+   "id": "Hip2Save:2782777631",
    "source": "Hip2Save",
    "title": "Over $75 Worth Of Fenty Beauty Cosmetics Only $37 at Sephora",
    "url": "https://hip2save.com/2019/09/04/over-75-worth-of-fenty-beauty-cosmetics-only-37-at-sephora/",
@@ -3761,7 +3778,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Fenty"
   },
   {
-   "id": "Hip2Save:2747174627",
+   "id": "Hip2Save:5051248783",
    "source": "Hip2Save",
    "title": "Urban Decay Eyeshadow Palette AND Mini Too Faced Mascara Only $29 at Sephora (Regularly $49) + More",
    "url": "https://hip2save.com/2019/05/23/urban-decay-eyeshadow-palette-and-mini-too-faced-mascara-only-29-at-sephora-regularly-49-more/",
@@ -3777,7 +3794,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Too+Faced"
   },
   {
-   "id": "Hip2Save:7323620888",
+   "id": "Hip2Save:1283615793",
    "source": "Hip2Save",
    "title": "Free Sephora Collection Clay Mask Sample",
    "url": "https://hip2save.com/2019/05/23/free-sephora-collection-clay-mask-sample/",
@@ -3790,7 +3807,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Collection+Clay+Mask"
   },
   {
-   "id": "Hip2Save:9463382882",
+   "id": "Hip2Save:1204948302",
    "source": "Hip2Save",
    "title": "Free $5 Gift Card for New Bitmo App Users (Dunkin\u2019, Sephora, Panera Bread & More)",
    "url": "https://hip2save.com/2018/12/26/free-5-gift-card-for-new-bitmo-app-users-dunkin-sephora-panera-bread-more/",
@@ -3807,7 +3824,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Gift+Card+Bitmo+App"
   },
   {
-   "id": "Hip2Save:8593212458",
+   "id": "Hip2Save:7377032674",
    "source": "Hip2Save",
    "title": "Bumble and Bumble Pr\u00eat-\u00e0-powder Dry Shampoo Only $14 at Sephora (Regularly $28)",
    "url": "https://hip2save.com/2018/10/25/bumble-and-bumble-pret-a-powder-dry-shampoo-only-14-at-sephora-regularly-28/",
@@ -3820,7 +3837,7 @@
    "store_url": "https://www.sephora.com/search?keyword=Bumble+Bumble+Pr%C3%AAt+%C3%A0"
   },
   {
-   "id": "Hip2Save:4509690232",
+   "id": "Hip2Save:9555288779",
    "source": "Hip2Save",
    "title": "Sephora 2018 Beauty Advent Calendars as Low as $36 (Online Only)",
    "url": "https://hip2save.com/2018/10/12/sephora-2018-beauty-advent-calendars-as-low-as-36-online-only/",
@@ -3831,23 +3848,6 @@
    "type_labels": [],
    "retailer": "Sephora",
    "store_url": "https://www.sephora.com/search?keyword=Sephora+Beauty+Advent+Calendars"
-  },
-  {
-   "id": "Hip2Save:3553995527",
-   "source": "Hip2Save",
-   "title": "Celebrate Your Birthday with a FREE Sephora Mini Beauty Bundle (Valid In-Store or Online)",
-   "url": "https://hip2save.com/2018/08/21/free-birthday-bundle-sephora/",
-   "created": 1534899001,
-   "score": 0,
-   "brands": [],
-   "types": [
-    "gwp"
-   ],
-   "type_labels": [
-    "Free gift"
-   ],
-   "retailer": "Sephora",
-   "store_url": "https://www.sephora.com/search?keyword=Celebrate+Your+Birthday+Sephora"
   }
  ],
  "stacks": [
@@ -3872,7 +3872,7 @@
     }
    ],
    "item_ids": [
-    "Slickdeals:5163993390"
+    "Slickdeals:4499454121"
    ],
    "latest": 1798482817
   },
@@ -3895,8 +3895,8 @@
     }
    ],
    "item_ids": [
-    "Hip2Save:6881090332",
-    "Hip2Save:873368124"
+    "Hip2Save:9149151825",
+    "Hip2Save:9284938022"
    ],
    "latest": 1798572600
   },
@@ -3920,8 +3920,8 @@
     }
    ],
    "item_ids": [
-    "Slickdeals:6603246001",
-    "Hip2Save:5076363133"
+    "Slickdeals:342245044",
+    "Hip2Save:9485919896"
    ],
    "latest": 1798456130
   }
